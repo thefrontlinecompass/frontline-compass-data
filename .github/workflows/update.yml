@@ -1,0 +1,20 @@
+name: Update data
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sh scripts/update.sh
+      - name: Commit if changed
+        run: |
+          git config user.name "frontline-compass-bot"
+          git config user.email "info@thefrontlinecompass.com"
+          git add data
+          git diff --cached --quiet || git commit -m "Data update $(date -u +%F)"
+          git push
