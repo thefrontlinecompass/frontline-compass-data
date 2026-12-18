@@ -1,0 +1,12 @@
+{
+  "name": "frontline-compass-data",
+  "title": "Frontline Compass open data",
+  "homepage": "https://thefrontlinecompass.com/data/",
+  "licenses": [{ "name": "CC-BY-4.0", "path": "https://creativecommons.org/licenses/by/4.0/", "title": "Creative Commons Attribution 4.0" }],
+  "contributors": [{ "title": "Frontline Compass", "path": "https://thefrontlinecompass.com", "role": "author" }],
+  "resources": [
+    { "name": "refinery-strikes", "path": "data/refinery-strikes.csv", "format": "csv", "mediatype": "text/csv", "dialect": { "commentChar": "#" }, "description": "Ukrainian strikes on Russian oil refineries, export terminals, pumping stations and depots since January 2024." },
+    { "name": "eastern-flank-incidents", "path": "data/eastern-flank-incidents.csv", "format": "csv", "mediatype": "text/csv", "dialect": { "commentChar": "#" }, "description": "Russian hybrid incidents against NATO's eastern members." },
+    { "name": "peace-talks", "path": "data/peace-talks.csv", "format": "csv", "mediatype": "text/csv", "dialect": { "commentChar": "#" }, "description": "Russia–Ukraine negotiations timeline." }
+  ]
+}
