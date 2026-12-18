@@ -1,0 +1,692 @@
+{
+ "publisher": "Frontline Compass",
+ "website": "https://thefrontlinecompass.com",
+ "licence_note": "Headlines, summaries and key facts may be quoted with credit to Frontline Compass and a link to the article URL. Tracker data is CC BY 4.0.",
+ "docs": "https://thefrontlinecompass.com/api/v1/",
+ "dataset": "Russia–Ukraine peace talks timeline",
+ "description": "Dated meetings, proposals and statements in the negotiations, with sources.",
+ "licence": "CC BY 4.0 — credit \"Frontline Compass\" with a link to the tracker page",
+ "tracker_page": "https://thefrontlinecompass.com/trackers/peace-talks/",
+ "count": 31,
+ "items": [
+  {
+   "date": "2026-12-16",
+   "date_precision": "day",
+   "id": "gomel-border-trilateral",
+   "kind": "talks",
+   "title": "Witkoff and Kushner meet Ukrainian and Russian negotiators at the Belarus border",
+   "place": "Nova Huta crossing, Belarus–Ukraine border",
+   "region": null,
+   "country": "Belarus",
+   "lat": 52.1,
+   "lon": 31.12,
+   "value": null,
+   "summary": "US envoys held a brief three-way meeting with Ukrainian and Russian teams during the second day of the prisoner exchange; Witkoff said Washington wants an immediate follow-up round in Abu Dhabi or elsewhere.",
+   "sources": [
+    {
+     "url": "https://www.cbsnews.com/news/russia-ukraine-war-kushner-witkoff-prisoner-swap-second-day/",
+     "name": "CBS News — Kushner and Witkoff meet with Russian and Ukrainian officials"
+    },
+    {
+     "url": "https://aa.com.tr/en/russia-ukraine-war/us-eyes-immediate-follow-up-russia-ukraine-peace-talks/4161228",
+     "name": "Anadolu Agency — US eyes immediate follow-up Russia-Ukraine peace talks"
+    },
+    {
+     "url": "https://www.kyivpost.com/post/93103",
+     "name": "Kyiv Post — Ukraine, US and Russia conclude trilateral talks near Belarus border"
+    }
+   ],
+   "article": "https://thefrontlinecompass.com/news/witkoff-kushner-gomel-trilateral-meeting-belarus-border/"
+  },
+  {
+   "date": "2026-12-14",
+   "date_precision": "day",
+   "id": "christmas-truce-statement",
+   "kind": "proposal",
+   "title": "Kremlin says it is preparing a statement on a 25 December truce",
+   "place": "Moscow",
+   "region": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "value": null,
+   "summary": "The US proposed a pause from 24 to 26 December; Kyiv backs nine days of silence.",
+   "sources": [
+    {
+     "url": "https://tass.com/politics/2234535",
+     "name": "TASS — Russia to respond to Christmas ceasefire proposal"
+    }
+   ],
+   "article": "https://thefrontlinecompass.com/news/kremlin-christmas-truce-december-25-statement/"
+  },
+  {
+   "date": "2026-12-14",
+   "date_precision": "day",
+   "id": "holiday-ceasefires-announced",
+   "kind": "ceasefire",
+   "title": "Russia announces three 48-hour holiday ceasefires",
+   "place": "Moscow",
+   "region": null,
+   "country": "Russia",
+   "lat": null,
+   "lon": null,
+   "value": null,
+   "summary": "Russia's Defence Ministry says Putin ordered all strikes halted on 24–26 Dec, 31 Dec–2 Jan and 6–8 Jan, warning of a response to violations.",
+   "sources": [
+    {
+     "url": "https://www.themoscowtimes.com/2026/12/14/russia-expands-holiday-ceasefire-in-ukraine-to-cover-dec-25-christmas-a812521",
+     "name": "The Moscow Times"
+    },
+    {
+     "url": "https://www.cp24.com/news/world/2026/12/14/russia-announces-3-holiday-ceasefires-in-ukraine-warning-it-will-respond-if-kyiv-fights-on/",
+     "name": "AP via CP24"
+    }
+   ],
+   "article": "https://thefrontlinecompass.com/news/russia-three-holiday-ceasefires-december-24/"
+  },
+  {
+   "date": "2026-12-14",
+   "date_precision": "day",
+   "id": "putin-g20-court-condition",
+   "kind": "setback",
+   "title": "Putin tells G20 a deal needs Ukraine's Constitutional Court confirmed as legitimate",
+   "place": "Miami (by video)",
+   "region": null,
+   "country": "Russia",
+   "lat": null,
+   "lon": null,
+   "value": null,
+   "summary": "In a video address to the G20, Putin denied invading Ukraine, questioned Kyiv's legitimacy and set a new condition on Ukraine's Constitutional Court.",
+   "sources": [
+    {
+     "url": "https://kyivindependent.com/putin-sets-new-peace-deal-condition-as-he-questions-ukraines-leadership-legitimacy/",
+     "name": "Kyiv Independent"
+    },
+    {
+     "url": "https://openchronicle.org/2026/12/14/53416/",
+     "name": "Open Chronicle"
+    }
+   ],
+   "article": "https://thefrontlinecompass.com/news/putin-g20-speech-not-an-invasion-burnham/"
+  },
+  {
+   "date": "2026-12-11",
+   "date_precision": "day",
+   "id": "holiday-truces",
+   "kind": "ceasefire",
+   "title": "Trump announces New Year and Orthodox Christmas truces after a call with Putin",
+   "place": "Phone call",
+   "region": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "value": null,
+   "summary": "Truces for 31 Dec–2 Jan and 6–8 Jan, according to Trump and the Kremlin.",
+   "sources": [
+    {
+     "url": "https://unn.ua/en/news/the-kremlin-is-preparing-a-statement-on-a-christmas-truce-in-december-and-says-that-putin-does-not-plan-to-talk-about-ukraine-at-the-g20-summit",
+     "name": "UNN — Kremlin on Christmas truce"
+    }
+   ],
+   "article": "https://thefrontlinecompass.com/news/holiday-truces-russia-ceasefire-record-analysis/"
+  },
+  {
+   "date": "2026-12-07",
+   "date_precision": "day",
+   "id": "kremlin-stalled",
+   "kind": "setback",
+   "title": "Kremlin says the negotiation process has stalled",
+   "place": "Moscow",
+   "region": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "value": null,
+   "summary": "No date has been agreed for a new trilateral round.",
+   "sources": [
+    {
+     "url": "https://kurs.com.ua/en/novost/1491465-u-kremli-zajavili-pro-galmuvannja-peregovornogo-procesu-shodo-ukrayini",
+     "name": "Kurs — Kremlin says talks have stalled"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-12-04",
+   "date_precision": "day",
+   "id": "washington-statement",
+   "kind": "proposal",
+   "title": "Ukraine, five European states, the EU and NATO urge Russia to set a date for talks",
+   "place": "Washington",
+   "region": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "value": null,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://kurs.com.ua/en/novost/1491465-u-kremli-zajavili-pro-galmuvannja-peregovornogo-procesu-shodo-ukrayini",
+     "name": "Kurs — Kremlin says talks have stalled"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-11-19",
+   "date_precision": "day",
+   "id": "berlin-coalition",
+   "kind": "summit",
+   "title": "Coalition of the Willing summit in Berlin",
+   "place": "Berlin",
+   "region": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "value": null,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia",
+     "name": "Al Jazeera — Ukraine, US and Europe weigh talks"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-11-12",
+   "date_precision": "day",
+   "id": "moscow-dublin",
+   "kind": "talks",
+   "title": "Witkoff and Kushner brief Putin, then meet Zelensky in Dublin",
+   "place": "Moscow / Dublin",
+   "region": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "value": null,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://www.prio.org/comments/1933",
+     "name": "PRIO — Abu Dhabi talks yield little progress"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-11-10",
+   "date_precision": "day",
+   "id": "abu-dhabi-4",
+   "kind": "talks",
+   "title": "Talks resume in Abu Dhabi after a nine-month pause",
+   "place": "Abu Dhabi",
+   "region": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "value": null,
+   "summary": "They ended with a promise to continue and to bring Europeans in.",
+   "sources": [
+    {
+     "url": "https://www.dailysabah.com/world/europe/russia-ukraine-resume-us-mediated-peace-talks-after-9-months/amp",
+     "name": "Daily Sabah — Talks resume after 9 months"
+    },
+    {
+     "url": "https://www.prio.org/comments/1933",
+     "name": "PRIO — Abu Dhabi talks yield little progress"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-10-21",
+   "date_precision": "day",
+   "id": "resume-in-principle",
+   "kind": "proposal",
+   "title": "Kremlin says Putin agreed in principle to resume talks after 10 November",
+   "place": "Moscow",
+   "region": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "value": null,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://www.yahoo.com/news/world/articles/past-talks-involving-russia-ukraine-051915276.html",
+     "name": "AP (via Yahoo) — Past talks involving Russia and Ukraine"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-02-28",
+   "date_precision": "day",
+   "id": "iran-war",
+   "kind": "setback",
+   "title": "US–Israeli war with Iran pushes Ukraine talks down the agenda",
+   "place": "—",
+   "region": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "value": null,
+   "summary": "Formal talks stalled for nine months.",
+   "sources": [
+    {
+     "url": "https://www.yahoo.com/news/world/articles/past-talks-involving-russia-ukraine-051915276.html",
+     "name": "AP (via Yahoo) — Past talks involving Russia and Ukraine"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-02-17",
+   "date_precision": "day",
+   "id": "geneva-trilateral",
+   "kind": "talks",
+   "title": "Third trilateral round in Geneva ends without a breakthrough",
+   "place": "Geneva",
+   "region": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "value": null,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/2026_United_States%E2%80%93Ukraine%E2%80%93Russia_meetings_in_Geneva",
+     "name": "Wikipedia — 2026 US–Ukraine–Russia meetings in Geneva"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-02-04",
+   "date_precision": "day",
+   "id": "abu-dhabi-2",
+   "kind": "talks",
+   "title": "Second Abu Dhabi round agrees a 314-prisoner exchange",
+   "place": "Abu Dhabi",
+   "region": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "value": null,
+   "summary": "Political and security issues were left unresolved.",
+   "sources": [
+    {
+     "url": "https://www.newsonair.gov.in/russia-ukraine-us-conclude-second-round-of-peace-talks-in-abu-dhabi",
+     "name": "All India Radio — Abu Dhabi round concludes"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-01-23",
+   "date_precision": "day",
+   "id": "abu-dhabi-1",
+   "kind": "talks",
+   "title": "First trilateral US–Ukraine–Russia talks in Abu Dhabi",
+   "place": "Abu Dhabi",
+   "region": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "value": null,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://www.yahoo.com/news/world/articles/past-talks-involving-russia-ukraine-051915276.html",
+     "name": "AP (via Yahoo) — Past talks involving Russia and Ukraine"
+    },
+    {
+     "url": "https://www.siasat.com/russia-ukraine-us-to-hold-fresh-peace-talks-in-abu-dhabi-3572955/",
+     "name": "Siasat — Abu Dhabi talks"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-01-06",
+   "date_precision": "day",
+   "id": "paris-coalition",
+   "kind": "summit",
+   "title": "Coalition of the Willing summit in Paris on security guarantees",
+   "place": "Paris",
+   "region": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "value": null,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://www.yahoo.com/news/world/articles/past-talks-involving-russia-ukraine-051915276.html",
+     "name": "AP (via Yahoo) — Past talks involving Russia and Ukraine"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2025-12-28",
+   "date_precision": "day",
+   "id": "mar-a-lago-zelensky",
+   "kind": "summit",
+   "title": "Zelensky meets Trump in Florida",
+   "place": "Florida",
+   "region": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "value": null,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://www.yahoo.com/news/world/articles/past-talks-involving-russia-ukraine-051915276.html",
+     "name": "AP (via Yahoo) — Past talks involving Russia and Ukraine"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2025-12-14",
+   "date_precision": "day",
+   "id": "berlin-round",
+   "kind": "talks",
+   "title": "Berlin round focuses on security guarantees for Ukraine",
+   "place": "Berlin",
+   "region": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "value": null,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://re-russia.net/en/analytics/0374/",
+     "name": "Re:Russia — The December negotiation marathon"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2025-12-02",
+   "date_precision": "day",
+   "id": "moscow-witkoff-dec",
+   "kind": "talks",
+   "title": "Witkoff and Kushner meet Putin after US–Ukraine talks in Miami",
+   "place": "Moscow",
+   "region": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "value": null,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://newsukraine.rbc.ua/news/trump-s-team-between-miami-and-moscow-what-1765003128.html",
+     "name": "RBC-Ukraine — Trump’s team between Miami and Moscow"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2025-11-23",
+   "date_precision": "day",
+   "id": "geneva-us-ukraine",
+   "kind": "talks",
+   "title": "US and Ukrainian negotiators revise the plan in Geneva",
+   "place": "Geneva",
+   "region": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "value": null,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://re-russia.net/en/analytics/0374/",
+     "name": "Re:Russia — The December negotiation marathon"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2025-11-20",
+   "date_precision": "day",
+   "id": "28-point-plan",
+   "kind": "proposal",
+   "title": "US presents a 28-point peace plan to Kyiv",
+   "place": "Kyiv",
+   "region": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "value": null,
+   "summary": "Washington pressed Ukraine to accept it quickly; it was later revised.",
+   "sources": [
+    {
+     "url": "https://www.kyivpost.com/post/68714",
+     "name": "Kyiv Post — Peace plan timeline"
+    },
+    {
+     "url": "https://re-russia.net/en/analytics/0374/",
+     "name": "Re:Russia — The December negotiation marathon"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2025-08-18",
+   "date_precision": "day",
+   "id": "white-house-europeans",
+   "kind": "summit",
+   "title": "Zelensky and European leaders meet Trump at the White House",
+   "place": "Washington",
+   "region": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "value": null,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://www.yahoo.com/news/world/articles/past-talks-involving-russia-ukraine-051915276.html",
+     "name": "AP (via Yahoo) — Past talks involving Russia and Ukraine"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2025-08-15",
+   "date_precision": "day",
+   "id": "alaska-summit",
+   "kind": "summit",
+   "title": "Trump and Putin meet in Anchorage, Alaska",
+   "place": "Anchorage",
+   "region": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "value": null,
+   "summary": "No ceasefire was agreed.",
+   "sources": [
+    {
+     "url": "https://www.yahoo.com/news/world/articles/past-talks-involving-russia-ukraine-051915276.html",
+     "name": "AP (via Yahoo) — Past talks involving Russia and Ukraine"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2025-07-23",
+   "date_precision": "day",
+   "id": "istanbul-3",
+   "kind": "talks",
+   "title": "Third Istanbul round ends without a ceasefire",
+   "place": "Istanbul",
+   "region": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "value": null,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://tass.com/politics/2087789",
+     "name": "TASS — Factbox: diplomatic efforts on Ukraine"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2025-06-02",
+   "date_precision": "day",
+   "id": "istanbul-2",
+   "kind": "talks",
+   "title": "Second Istanbul round: sides swap peace memoranda",
+   "place": "Istanbul",
+   "region": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "value": null,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://tass.com/politics/2087789",
+     "name": "TASS — Factbox: diplomatic efforts on Ukraine"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2025-05-16",
+   "date_precision": "day",
+   "id": "istanbul-1",
+   "kind": "talks",
+   "title": "First direct Russia–Ukraine talks since 2022",
+   "place": "Istanbul",
+   "region": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "value": null,
+   "summary": "The sides agreed a 1,000-for-1,000 prisoner exchange.",
+   "sources": [
+    {
+     "url": "https://tass.com/politics/2087789",
+     "name": "TASS — Factbox: diplomatic efforts on Ukraine"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2025-04-19",
+   "date_precision": "day",
+   "id": "easter-truce",
+   "kind": "ceasefire",
+   "title": "Putin declares a 30-hour Easter truce",
+   "place": "Moscow",
+   "region": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "value": null,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://www.yahoo.com/news/world/articles/past-talks-involving-russia-ukraine-051915276.html",
+     "name": "AP (via Yahoo) — Past talks involving Russia and Ukraine"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2025-03-18",
+   "date_precision": "day",
+   "id": "energy-moratorium",
+   "kind": "ceasefire",
+   "title": "Putin agrees to a 30-day pause on strikes on energy infrastructure",
+   "place": "Phone call",
+   "region": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "value": null,
+   "summary": "Both sides soon accused each other of violating it.",
+   "sources": [
+    {
+     "url": "https://www.yahoo.com/news/world/articles/past-talks-involving-russia-ukraine-051915276.html",
+     "name": "AP (via Yahoo) — Past talks involving Russia and Ukraine"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2025-03-11",
+   "date_precision": "day",
+   "id": "jeddah-ceasefire",
+   "kind": "proposal",
+   "title": "Ukraine backs a US proposal for a 30-day ceasefire",
+   "place": "Jeddah",
+   "region": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "value": null,
+   "summary": "Russia did not accept the full ceasefire.",
+   "sources": [
+    {
+     "url": "https://www.yahoo.com/news/world/articles/past-talks-involving-russia-ukraine-051915276.html",
+     "name": "AP (via Yahoo) — Past talks involving Russia and Ukraine"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2025-02-18",
+   "date_precision": "day",
+   "id": "riyadh-us-russia",
+   "kind": "talks",
+   "title": "US and Russian delegations meet in Riyadh without Ukraine",
+   "place": "Riyadh",
+   "region": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "value": null,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://www.yahoo.com/news/world/articles/past-talks-involving-russia-ukraine-051915276.html",
+     "name": "AP (via Yahoo) — Past talks involving Russia and Ukraine"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2025-02-12",
+   "date_precision": "day",
+   "id": "trump-putin-call",
+   "kind": "proposal",
+   "title": "Trump and Putin hold their first call and agree to start talks",
+   "place": "Washington / Moscow",
+   "region": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "value": null,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://www.yahoo.com/news/world/articles/past-talks-involving-russia-ukraine-051915276.html",
+     "name": "AP (via Yahoo) — Past talks involving Russia and Ukraine"
+    }
+   ],
+   "article": null
+  }
+ ]
+}

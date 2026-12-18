@@ -1,0 +1,3831 @@
+{
+ "publisher": "Frontline Compass",
+ "website": "https://thefrontlinecompass.com",
+ "licence_note": "Headlines, summaries and key facts may be quoted with credit to Frontline Compass and a link to the article URL. Tracker data is CC BY 4.0.",
+ "docs": "https://thefrontlinecompass.com/api/v1/",
+ "dataset": "Ukrainian strikes on Russian oil refineries, terminals and depots",
+ "description": "One row per reported strike since January 2024: date, facility, type, location, operator, yearly capacity and sources.",
+ "licence": "CC BY 4.0 — credit \"Frontline Compass\" with a link to the tracker page",
+ "tracker_page": "https://thefrontlinecompass.com/trackers/refinery-strikes/",
+ "count": 178,
+ "items": [
+  {
+   "date": "2026-12-17",
+   "date_precision": "day",
+   "id": "ryazan",
+   "kind": "refinery",
+   "title": "Ryazan refinery",
+   "place": "Ryazan",
+   "region": "Ryazan Oblast",
+   "country": "Russia",
+   "lat": 54.58,
+   "lon": 39.79,
+   "value": 13.1,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://kyivindependent.com/fires-burn-in-ryazan-after-ukrainian-forces-launch-drone-strikes/",
+     "name": "Ukraine's General Staff via Kyiv Independent — Ryazan refinery strike damages 2 processing units"
+    },
+    {
+     "url": "https://militarnyi.com/en/news/two-oil-refining-units-caught-fire-ryazan-oil-refinery/",
+     "name": "Militarnyi — Two primary oil refining units caught fire at the Ryazan oil refinery"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-12-14",
+   "date_precision": "day",
+   "id": "nikolskoye",
+   "kind": "pumping",
+   "title": "Nikolskoye oil pumping station",
+   "place": "Novonikolskoye",
+   "region": "Tambov Oblast",
+   "country": "Russia",
+   "lat": 52.95,
+   "lon": 40.45,
+   "value": null,
+   "summary": "Ukraine's General Staff said the station on the main crude pipeline network was hit and a fire broke out.",
+   "sources": [
+    {
+     "url": "https://www.ukrinform.net/rubric-ato/4195432-ukrainian-defense-forces-strike-oil-pumping-station-in-russias-tambov-region-and-radar-in-crimea.html",
+     "name": "Ukrinform — Defense Forces strike oil pumping station in Tambov region"
+    },
+    {
+     "url": "https://ua.news/en/war-vs-rf/sili-oboroni-urazili-naftoperekachuvalnu-stantsiiu-v-rosiyi-ta-radar-u-krimu-genshtab",
+     "name": "UA.NEWS — Defense Forces struck an oil pumping station in Russia — General Staff"
+    }
+   ],
+   "article": "https://thefrontlinecompass.com/news/ukraine-war-briefing-2026-12-16/"
+  },
+  {
+   "date": "2026-12-14",
+   "date_precision": "day",
+   "id": "perm",
+   "kind": "refinery",
+   "title": "Perm refinery",
+   "place": "Perm",
+   "region": "Perm Krai",
+   "country": "Russia",
+   "lat": 57.92,
+   "lon": 56.13,
+   "value": 12.6,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://kyivindependent.com/ukraine-war-latest-ukraine-disrupts-production-of-250-russian-iskander-missiles-all-planned-yars-missiles-general-staff-says/",
+     "name": "Ukraine's General Staff via Kyiv Independent — Ukraine war latest, 17 December"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-12-11",
+   "date_precision": "day",
+   "id": "novatek",
+   "kind": "refinery",
+   "title": "Novatek Ust-Luga condensate plant",
+   "place": "Ust-Luga",
+   "region": "Leningrad Oblast",
+   "country": "Russia",
+   "lat": 59.67,
+   "lon": 28.3,
+   "value": 6,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://www.pravda.com.ua/eng/news/2026/12/11/8067317/",
+     "name": "Ukrainska Pravda — Novatek-Ust-Luga plant struck"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-12-08",
+   "date_precision": "day",
+   "id": "dinskaya",
+   "kind": "depot",
+   "title": "Dinskaya oil depot (Rosneft-Kubannefteprodukt)",
+   "place": "Dinskaya",
+   "region": "Krasnodar Krai",
+   "country": "Russia",
+   "lat": 45.203,
+   "lon": 39.235,
+   "value": null,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://www.kyivpost.com/post/92419",
+     "name": "Kyiv Post — Fire at Dinskaya oil depot"
+    },
+    {
+     "url": "https://ua.news/en/war-vs-rf/droni-sbu-urazili-naftobazu-rosnefti-u-krasnodarskomu-krayi-rf",
+     "name": "UA News — SBU claims strike"
+    },
+    {
+     "url": "https://thefrontlinecompass.com/news/dinskaya-oil-depot-fire-satellite-verification/",
+     "name": "Frontline Compass — NASA fire data check"
+    }
+   ],
+   "article": "https://thefrontlinecompass.com/news/dinskaya-oil-depot-fire-satellite-verification/"
+  },
+  {
+   "date": "2026-12-03",
+   "date_precision": "day",
+   "id": "taneco",
+   "kind": "refinery",
+   "title": "TANECO refinery",
+   "place": "Nizhnekamsk",
+   "region": "Tatarstan",
+   "country": "Russia",
+   "lat": 55.62,
+   "lon": 51.94,
+   "value": 17,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://www.ukrinform.net/rubric-ato/4191307-ukrainian-drones-hit-oil-refinery-in-russias-nizhnekamsk.html",
+     "name": "Ukrinform — Taneco refinery hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-11-28",
+   "date_precision": "day",
+   "id": "novosh",
+   "kind": "refinery",
+   "title": "Novoshakhtinsk refinery",
+   "place": "Novoshakhtinsk",
+   "region": "Rostov Oblast",
+   "country": "Russia",
+   "lat": 47.8,
+   "lon": 39.98,
+   "value": null,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://militarnyi.com/en/articles/deep-strikes-in-november-17-russian-refineries-airfields-and-ships-targeted/",
+     "name": "Militarnyi — Deep strikes in November"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-11-26",
+   "date_precision": "day",
+   "id": "slav",
+   "kind": "refinery",
+   "title": "Slavyansk ECO refinery",
+   "place": "Slavyansk-na-Kubani",
+   "region": "Krasnodar Krai",
+   "country": "Russia",
+   "lat": 45.25,
+   "lon": 38.12,
+   "value": 5.2,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://deepstrike.info/en/russian-oil-refineries",
+     "name": "Deepstrike.info — Russian refineries hit in 2026"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-11-25",
+   "date_precision": "day",
+   "id": "syzran",
+   "kind": "refinery",
+   "title": "Syzran refinery",
+   "place": "Syzran",
+   "region": "Samara Oblast",
+   "country": "Russia",
+   "lat": 53.15,
+   "lon": 48.47,
+   "value": 9,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://deepstrike.info/en/russian-oil-refineries",
+     "name": "Deepstrike.info — Russian refineries hit in 2026"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-11-25",
+   "date_precision": "day",
+   "id": "kuib",
+   "kind": "refinery",
+   "title": "Kuibyshev refinery",
+   "place": "Samara",
+   "region": "Samara Oblast",
+   "country": "Russia",
+   "lat": 53.13,
+   "lon": 50.09,
+   "value": 4.7,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://deepstrike.info/en/russian-oil-refineries",
+     "name": "Deepstrike.info — Russian refineries hit in 2026"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-11-23",
+   "date_precision": "day",
+   "id": "perm",
+   "kind": "refinery",
+   "title": "Perm refinery",
+   "place": "Perm",
+   "region": "Perm Krai",
+   "country": "Russia",
+   "lat": 57.92,
+   "lon": 56.13,
+   "value": 12.6,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://euromaidanpress.com/?p=433594",
+     "name": "Euromaidan Press — 15 Russian refineries attacked in November"
+    },
+    {
+     "url": "https://militarnyi.com/en/articles/deep-strikes-in-november-17-russian-refineries-airfields-and-ships-targeted/",
+     "name": "Militarnyi — Deep strikes in November"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-11-23",
+   "date_precision": "day",
+   "id": "novosh",
+   "kind": "refinery",
+   "title": "Novoshakhtinsk refinery",
+   "place": "Novoshakhtinsk",
+   "region": "Rostov Oblast",
+   "country": "Russia",
+   "lat": 47.8,
+   "lon": 39.98,
+   "value": null,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://militarnyi.com/en/articles/deep-strikes-in-november-17-russian-refineries-airfields-and-ships-targeted/",
+     "name": "Militarnyi — Deep strikes in November"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-11-18",
+   "date_precision": "day",
+   "id": "ilsky",
+   "kind": "refinery",
+   "title": "Ilsky refinery",
+   "place": "Ilsky",
+   "region": "Krasnodar Krai",
+   "country": "Russia",
+   "lat": 44.85,
+   "lon": 38.56,
+   "value": 6.6,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://militarnyi.com/en/articles/deep-strikes-in-november-17-russian-refineries-airfields-and-ships-targeted/",
+     "name": "Militarnyi — Deep strikes in November"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-11-18",
+   "date_precision": "day",
+   "id": "afipsky",
+   "kind": "refinery",
+   "title": "Afipsky refinery",
+   "place": "Afipsky",
+   "region": "Krasnodar Krai",
+   "country": "Russia",
+   "lat": 44.89,
+   "lon": 38.84,
+   "value": 6.25,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://militarnyi.com/en/articles/deep-strikes-in-november-17-russian-refineries-airfields-and-ships-targeted/",
+     "name": "Militarnyi — Deep strikes in November"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-11-17",
+   "date_precision": "day",
+   "id": "ufaneft",
+   "kind": "refinery",
+   "title": "Bashneft-Ufaneftekhim refinery",
+   "place": "Ufa",
+   "region": "Bashkortostan",
+   "country": "Russia",
+   "lat": 54.85,
+   "lon": 56.04,
+   "value": null,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://deepstrike.info/en/russian-oil-refineries",
+     "name": "Deepstrike.info — Russian refineries hit in 2026"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-11-17",
+   "date_precision": "day",
+   "id": "salavat",
+   "kind": "refinery",
+   "title": "Gazprom Neftekhim Salavat",
+   "place": "Salavat",
+   "region": "Bashkortostan",
+   "country": "Russia",
+   "lat": 53.39,
+   "lon": 55.93,
+   "value": null,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://militarnyi.com/en/articles/deep-strikes-in-november-17-russian-refineries-airfields-and-ships-targeted/",
+     "name": "Militarnyi — Deep strikes in November"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-11-16",
+   "date_precision": "day",
+   "id": "ilsky",
+   "kind": "refinery",
+   "title": "Ilsky refinery",
+   "place": "Ilsky",
+   "region": "Krasnodar Krai",
+   "country": "Russia",
+   "lat": 44.85,
+   "lon": 38.56,
+   "value": 6.6,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://militarnyi.com/en/articles/deep-strikes-in-november-17-russian-refineries-airfields-and-ships-targeted/",
+     "name": "Militarnyi — Deep strikes in November"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-11-15",
+   "date_precision": "day",
+   "id": "taif",
+   "kind": "refinery",
+   "title": "TAIF-NK refinery",
+   "place": "Nizhnekamsk",
+   "region": "Tatarstan",
+   "country": "Russia",
+   "lat": 55.65,
+   "lon": 51.83,
+   "value": 8.5,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://deepstrike.info/en/russian-oil-refineries",
+     "name": "Deepstrike.info — Russian refineries hit in 2026"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-11-12",
+   "date_precision": "day",
+   "id": "volgograd",
+   "kind": "refinery",
+   "title": "Volgograd refinery",
+   "place": "Volgograd",
+   "region": "Volgograd Oblast",
+   "country": "Russia",
+   "lat": 48.5,
+   "lon": 44.58,
+   "value": 13.7,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://deepstrike.info/en/russian-oil-refineries",
+     "name": "Deepstrike.info — Russian refineries hit in 2026"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-11-11",
+   "date_precision": "day",
+   "id": "omsk",
+   "kind": "refinery",
+   "title": "Omsk refinery",
+   "place": "Omsk",
+   "region": "Omsk Oblast",
+   "country": "Russia",
+   "lat": 55.08,
+   "lon": 73.24,
+   "value": 22,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://www.dagens.com/war/ukraine-strikes-russias-five-largest-oil-refineries-in-two-week-campaign",
+     "name": "Dagens — Ukraine strikes Russia’s five largest refineries"
+    },
+    {
+     "url": "https://deepstrike.info/en/russian-oil-refineries",
+     "name": "Deepstrike.info — Russian refineries hit in 2026"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-11-09",
+   "date_precision": "day",
+   "id": "kirishi",
+   "kind": "refinery",
+   "title": "Kirishi refinery (KINEF)",
+   "place": "Kirishi",
+   "region": "Leningrad Oblast",
+   "country": "Russia",
+   "lat": 59.47,
+   "lon": 32.03,
+   "value": 17.5,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.interfax.com.ua/news/general/1235400.html",
+     "name": "Interfax-Ukraine — General Staff: five largest refineries struck"
+    },
+    {
+     "url": "https://deepstrike.info/en/russian-oil-refineries",
+     "name": "Deepstrike.info — Russian refineries hit in 2026"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-11-07",
+   "date_precision": "day",
+   "id": "saratov",
+   "kind": "refinery",
+   "title": "Saratov refinery",
+   "place": "Saratov",
+   "region": "Saratov Oblast",
+   "country": "Russia",
+   "lat": 51.49,
+   "lon": 46.07,
+   "value": 5.8,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.interfax.com.ua/news/general/1235400.html",
+     "name": "Interfax-Ukraine — General Staff: five largest refineries struck"
+    },
+    {
+     "url": "https://deepstrike.info/en/russian-oil-refineries",
+     "name": "Deepstrike.info — Russian refineries hit in 2026"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-11-06",
+   "date_precision": "day",
+   "id": "afipsky",
+   "kind": "refinery",
+   "title": "Afipsky refinery",
+   "place": "Afipsky",
+   "region": "Krasnodar Krai",
+   "country": "Russia",
+   "lat": 44.89,
+   "lon": 38.84,
+   "value": 6.25,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://militarnyi.com/en/articles/deep-strikes-in-november-17-russian-refineries-airfields-and-ships-targeted/",
+     "name": "Militarnyi — Deep strikes in November"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-11-05",
+   "date_precision": "day",
+   "id": "ryazan",
+   "kind": "refinery",
+   "title": "Ryazan refinery",
+   "place": "Ryazan",
+   "region": "Ryazan Oblast",
+   "country": "Russia",
+   "lat": 54.58,
+   "lon": 39.79,
+   "value": 13.1,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://www.dagens.com/war/ukraine-strikes-russias-five-largest-oil-refineries-in-two-week-campaign",
+     "name": "Dagens — Ukraine strikes Russia’s five largest refineries"
+    },
+    {
+     "url": "https://deepstrike.info/en/russian-oil-refineries",
+     "name": "Deepstrike.info — Russian refineries hit in 2026"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-11-03",
+   "date_precision": "day",
+   "id": "yanos",
+   "kind": "refinery",
+   "title": "YANOS refinery",
+   "place": "Yaroslavl",
+   "region": "Yaroslavl Oblast",
+   "country": "Russia",
+   "lat": 57.55,
+   "lon": 39.97,
+   "value": 14.9,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://www.dagens.com/war/ukraine-strikes-russias-five-largest-oil-refineries-in-two-week-campaign",
+     "name": "Dagens — Ukraine strikes Russia’s five largest refineries"
+    },
+    {
+     "url": "https://deepstrike.info/en/russian-oil-refineries",
+     "name": "Deepstrike.info — Russian refineries hit in 2026"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-11-01",
+   "date_precision": "day",
+   "id": "kstovo",
+   "kind": "refinery",
+   "title": "NORSI refinery",
+   "place": "Kstovo",
+   "region": "Nizhny Novgorod Oblast",
+   "country": "Russia",
+   "lat": 56.17,
+   "lon": 44.13,
+   "value": 15,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://www.dagens.com/war/ukraine-strikes-russias-five-largest-oil-refineries-in-two-week-campaign",
+     "name": "Dagens — Ukraine strikes Russia’s five largest refineries"
+    },
+    {
+     "url": "https://deepstrike.info/en/russian-oil-refineries",
+     "name": "Deepstrike.info — Russian refineries hit in 2026"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-11-01",
+   "date_precision": "month",
+   "id": "ustluga",
+   "kind": "terminal",
+   "title": "Ust-Luga oil terminals",
+   "place": "Ust-Luga",
+   "region": "Leningrad Oblast",
+   "country": "Russia",
+   "lat": 59.69,
+   "lon": 28.42,
+   "value": 32.9,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://mod.gov.ua/en/news/deep-strike-operations-kerch-bridge-november-2026",
+     "name": "Ukraine Ministry of Defence — November strike summary"
+    },
+    {
+     "url": "https://militarnyi.com/en/articles/deep-strikes-in-november-17-russian-refineries-airfields-and-ships-targeted/",
+     "name": "Militarnyi — Deep strikes in November"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-11-01",
+   "date_precision": "month",
+   "id": "vitino",
+   "kind": "terminal",
+   "title": "Vitino oil terminal",
+   "place": "Vitino",
+   "region": "Murmansk Oblast",
+   "country": "Russia",
+   "lat": 67.07,
+   "lon": 32.33,
+   "value": null,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://militarnyi.com/en/articles/deep-strikes-in-november-17-russian-refineries-airfields-and-ships-targeted/",
+     "name": "Militarnyi — Deep strikes in November"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-10-31",
+   "date_precision": "day",
+   "id": "novoil",
+   "kind": "refinery",
+   "title": "Bashneft-Novoil refinery",
+   "place": "Ufa",
+   "region": "Bashkortostan",
+   "country": "Russia",
+   "lat": 54.79,
+   "lon": 56.1,
+   "value": 3.8,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://deepstrike.info/en/russian-oil-refineries",
+     "name": "Deepstrike.info — Russian refineries hit in 2026"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-10-30",
+   "date_precision": "day",
+   "id": "novokuib",
+   "kind": "refinery",
+   "title": "Novokuibyshevsk refinery",
+   "place": "Novokuibyshevsk",
+   "region": "Samara Oblast",
+   "country": "Russia",
+   "lat": 53.1,
+   "lon": 49.92,
+   "value": 5.74,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://deepstrike.info/en/russian-oil-refineries",
+     "name": "Deepstrike.info — Russian refineries hit in 2026"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-10-29",
+   "date_precision": "day",
+   "id": "mari",
+   "kind": "refinery",
+   "title": "Mari refinery",
+   "place": "Tabashino",
+   "region": "Mari El",
+   "country": "Russia",
+   "lat": 56.7,
+   "lon": 47.96,
+   "value": null,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://www.yahoo.com/news/articles/ukrainian-drones-hit-two-russian-120900470.html",
+     "name": "Ukrainska Pravda (via Yahoo) — SOF strike on Mari refinery"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-10-09",
+   "date_precision": "day",
+   "id": "ukhta",
+   "kind": "refinery",
+   "title": "Ukhta refinery",
+   "place": "Ukhta",
+   "region": "Komi Republic",
+   "country": "Russia",
+   "lat": 63.56,
+   "lon": 53.75,
+   "value": 3,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://www.intellinews.com/missile-war-monitor-trump-clears-russian-diesel-imports-as-ukrainian-drones-set-rostov-fuel-terminal-ablaze-474972/",
+     "name": "bne IntelliNews — Missile War Monitor, 10 October"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-10-08",
+   "date_precision": "day",
+   "id": "salavat",
+   "kind": "refinery",
+   "title": "Gazprom Neftekhim Salavat",
+   "place": "Salavat",
+   "region": "Bashkortostan",
+   "country": "Russia",
+   "lat": 53.39,
+   "lon": 55.93,
+   "value": null,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://deepstrike.info/en/russian-oil-refineries",
+     "name": "Deepstrike.info — Russian refineries hit in 2026"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-10-02",
+   "date_precision": "day",
+   "id": "volgograd",
+   "kind": "refinery",
+   "title": "Volgograd refinery",
+   "place": "Volgograd",
+   "region": "Volgograd Oblast",
+   "country": "Russia",
+   "lat": 48.5,
+   "lon": 44.58,
+   "value": 13.7,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://unn.ua/en/news/oil-facilities-and-more-zelenskyy-confirmed-strikes-in-the-black-sea-and-five-regions-of-the-russian-federation",
+     "name": "UNN — General Staff confirms Volgograd refinery strike"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-09-26",
+   "date_precision": "day",
+   "id": "ilsky",
+   "kind": "refinery",
+   "title": "Ilsky refinery",
+   "place": "Ilsky",
+   "region": "Krasnodar Krai",
+   "country": "Russia",
+   "lat": 44.85,
+   "lon": 38.56,
+   "value": 6.6,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://kurs.com.ua/en/novost/1483697-minoboroni-pidbilo-pidsumki-udariv-po-rosiyi-za-veresen-urazheni-npz-viiskovi-zavodi-i-korabli",
+     "name": "Ukraine Ministry of Defence — September strike summary (Kurs)"
+    },
+    {
+     "url": "https://deepstrike.info/en/russian-oil-refineries",
+     "name": "Deepstrike.info — Russian refineries hit in 2026"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-09-25",
+   "date_precision": "day",
+   "id": "perm",
+   "kind": "refinery",
+   "title": "Perm refinery",
+   "place": "Perm",
+   "region": "Perm Krai",
+   "country": "Russia",
+   "lat": 57.92,
+   "lon": 56.13,
+   "value": 12.6,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://kurs.com.ua/en/novost/1483697-minoboroni-pidbilo-pidsumki-udariv-po-rosiyi-za-veresen-urazheni-npz-viiskovi-zavodi-i-korabli",
+     "name": "Ukraine Ministry of Defence — September strike summary (Kurs)"
+    },
+    {
+     "url": "https://deepstrike.info/en/russian-oil-refineries",
+     "name": "Deepstrike.info — Russian refineries hit in 2026"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-09-25",
+   "date_precision": "day",
+   "id": "novosh",
+   "kind": "refinery",
+   "title": "Novoshakhtinsk refinery",
+   "place": "Novoshakhtinsk",
+   "region": "Rostov Oblast",
+   "country": "Russia",
+   "lat": 47.8,
+   "lon": 39.98,
+   "value": null,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://kurs.com.ua/en/novost/1483697-minoboroni-pidbilo-pidsumki-udariv-po-rosiyi-za-veresen-urazheni-npz-viiskovi-zavodi-i-korabli",
+     "name": "Ukraine Ministry of Defence — September strike summary (Kurs)"
+    },
+    {
+     "url": "https://deepstrike.info/en/russian-oil-refineries",
+     "name": "Deepstrike.info — Russian refineries hit in 2026"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-09-22",
+   "date_precision": "day",
+   "id": "kuib",
+   "kind": "refinery",
+   "title": "Kuibyshev refinery",
+   "place": "Samara",
+   "region": "Samara Oblast",
+   "country": "Russia",
+   "lat": 53.13,
+   "lon": 50.09,
+   "value": 4.7,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://kurs.com.ua/en/novost/1483697-minoboroni-pidbilo-pidsumki-udariv-po-rosiyi-za-veresen-urazheni-npz-viiskovi-zavodi-i-korabli",
+     "name": "Ukraine Ministry of Defence — September strike summary (Kurs)"
+    },
+    {
+     "url": "https://deepstrike.info/en/russian-oil-refineries",
+     "name": "Deepstrike.info — Russian refineries hit in 2026"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-09-21",
+   "date_precision": "day",
+   "id": "unpz",
+   "kind": "refinery",
+   "title": "Bashneft-UNPZ refinery",
+   "place": "Ufa",
+   "region": "Bashkortostan",
+   "country": "Russia",
+   "lat": 54.82,
+   "lon": 56.07,
+   "value": 3.8,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://kurs.com.ua/en/novost/1483697-minoboroni-pidbilo-pidsumki-udariv-po-rosiyi-za-veresen-urazheni-npz-viiskovi-zavodi-i-korabli",
+     "name": "Ukraine Ministry of Defence — September strike summary (Kurs)"
+    },
+    {
+     "url": "https://deepstrike.info/en/russian-oil-refineries",
+     "name": "Deepstrike.info — Russian refineries hit in 2026"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-09-20",
+   "date_precision": "day",
+   "id": "moscow",
+   "kind": "refinery",
+   "title": "Moscow refinery",
+   "place": "Kapotnya, Moscow",
+   "region": "Moscow",
+   "country": "Russia",
+   "lat": 55.64,
+   "lon": 37.8,
+   "value": null,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.interfax.com.ua/news/general/1207500.html",
+     "name": "Interfax-Ukraine — General Staff weekly strike report, 21 September"
+    },
+    {
+     "url": "https://kurs.com.ua/en/novost/1483697-minoboroni-pidbilo-pidsumki-udariv-po-rosiyi-za-veresen-urazheni-npz-viiskovi-zavodi-i-korabli",
+     "name": "Ukraine Ministry of Defence — September strike summary (Kurs)"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-09-17",
+   "date_precision": "day",
+   "id": "yanos",
+   "kind": "refinery",
+   "title": "YANOS refinery",
+   "place": "Yaroslavl",
+   "region": "Yaroslavl Oblast",
+   "country": "Russia",
+   "lat": 57.55,
+   "lon": 39.97,
+   "value": 14.9,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://kurs.com.ua/en/novost/1483697-minoboroni-pidbilo-pidsumki-udariv-po-rosiyi-za-veresen-urazheni-npz-viiskovi-zavodi-i-korabli",
+     "name": "Ukraine Ministry of Defence — September strike summary (Kurs)"
+    },
+    {
+     "url": "https://deepstrike.info/en/russian-oil-refineries",
+     "name": "Deepstrike.info — Russian refineries hit in 2026"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-09-15",
+   "date_precision": "day",
+   "id": "syzran",
+   "kind": "refinery",
+   "title": "Syzran refinery",
+   "place": "Syzran",
+   "region": "Samara Oblast",
+   "country": "Russia",
+   "lat": 53.15,
+   "lon": 48.47,
+   "value": 9,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.interfax.com.ua/news/general/1207500.html",
+     "name": "Interfax-Ukraine — General Staff weekly strike report, 21 September"
+    },
+    {
+     "url": "https://kurs.com.ua/en/novost/1483697-minoboroni-pidbilo-pidsumki-udariv-po-rosiyi-za-veresen-urazheni-npz-viiskovi-zavodi-i-korabli",
+     "name": "Ukraine Ministry of Defence — September strike summary (Kurs)"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-09-01",
+   "date_precision": "month",
+   "id": "taneco",
+   "kind": "refinery",
+   "title": "TANECO refinery",
+   "place": "Nizhnekamsk",
+   "region": "Tatarstan",
+   "country": "Russia",
+   "lat": 55.62,
+   "lon": 51.94,
+   "value": 17,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://kurs.com.ua/en/novost/1483697-minoboroni-pidbilo-pidsumki-udariv-po-rosiyi-za-veresen-urazheni-npz-viiskovi-zavodi-i-korabli",
+     "name": "Ukraine Ministry of Defence — September strike summary (Kurs)"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-09-01",
+   "date_precision": "month",
+   "id": "saratov",
+   "kind": "refinery",
+   "title": "Saratov refinery",
+   "place": "Saratov",
+   "region": "Saratov Oblast",
+   "country": "Russia",
+   "lat": 51.49,
+   "lon": 46.07,
+   "value": 5.8,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://kurs.com.ua/en/novost/1483697-minoboroni-pidbilo-pidsumki-udariv-po-rosiyi-za-veresen-urazheni-npz-viiskovi-zavodi-i-korabli",
+     "name": "Ukraine Ministry of Defence — September strike summary (Kurs)"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-09-01",
+   "date_precision": "month",
+   "id": "slav",
+   "kind": "refinery",
+   "title": "Slavyansk ECO refinery",
+   "place": "Slavyansk-na-Kubani",
+   "region": "Krasnodar Krai",
+   "country": "Russia",
+   "lat": 45.25,
+   "lon": 38.12,
+   "value": 5.2,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://kurs.com.ua/en/novost/1483697-minoboroni-pidbilo-pidsumki-udariv-po-rosiyi-za-veresen-urazheni-npz-viiskovi-zavodi-i-korabli",
+     "name": "Ukraine Ministry of Defence — September strike summary (Kurs)"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-09-01",
+   "date_precision": "month",
+   "id": "novatek",
+   "kind": "refinery",
+   "title": "Novatek Ust-Luga condensate plant",
+   "place": "Ust-Luga",
+   "region": "Leningrad Oblast",
+   "country": "Russia",
+   "lat": 59.67,
+   "lon": 28.3,
+   "value": 6,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://kurs.com.ua/en/novost/1483697-minoboroni-pidbilo-pidsumki-udariv-po-rosiyi-za-veresen-urazheni-npz-viiskovi-zavodi-i-korabli",
+     "name": "Ukraine Ministry of Defence — September strike summary (Kurs)"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-08-26",
+   "date_precision": "day",
+   "id": "kstovo",
+   "kind": "refinery",
+   "title": "NORSI refinery",
+   "place": "Kstovo",
+   "region": "Nizhny Novgorod Oblast",
+   "country": "Russia",
+   "lat": 56.17,
+   "lon": 44.13,
+   "value": 15,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-08-13",
+   "date_precision": "day",
+   "id": "salavat",
+   "kind": "refinery",
+   "title": "Gazprom Neftekhim Salavat",
+   "place": "Salavat",
+   "region": "Bashkortostan",
+   "country": "Russia",
+   "lat": 53.39,
+   "lon": 55.93,
+   "value": null,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://www.bostonglobe.com/2026/08/13/world/russia-ukraine-war/",
+     "name": "Associated Press (via Boston Globe) — Salavat and Orsk strikes"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-08-11",
+   "date_precision": "day",
+   "id": "orsk",
+   "kind": "refinery",
+   "title": "Orsk refinery",
+   "place": "Orsk",
+   "region": "Orenburg Oblast",
+   "country": "Russia",
+   "lat": 51.25,
+   "lon": 58.52,
+   "value": 6.6,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://www.bostonglobe.com/2026/08/13/world/russia-ukraine-war/",
+     "name": "Associated Press (via Boston Globe) — Salavat and Orsk strikes"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-08-02",
+   "date_precision": "day",
+   "id": "ryazan",
+   "kind": "refinery",
+   "title": "Ryazan refinery",
+   "place": "Ryazan",
+   "region": "Ryazan Oblast",
+   "country": "Russia",
+   "lat": 54.58,
+   "lon": 39.79,
+   "value": 13.1,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-07-29",
+   "date_precision": "day",
+   "id": "ryazan",
+   "kind": "refinery",
+   "title": "Ryazan refinery",
+   "place": "Ryazan",
+   "region": "Ryazan Oblast",
+   "country": "Russia",
+   "lat": 54.58,
+   "lon": 39.79,
+   "value": 13.1,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-07-29",
+   "date_precision": "day",
+   "id": "perm",
+   "kind": "refinery",
+   "title": "Perm refinery",
+   "place": "Perm",
+   "region": "Perm Krai",
+   "country": "Russia",
+   "lat": 57.92,
+   "lon": 56.13,
+   "value": 12.6,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-07-25",
+   "date_precision": "day",
+   "id": "antipinsky",
+   "kind": "refinery",
+   "title": "Antipinsky refinery",
+   "place": "Tyumen",
+   "region": "Tyumen Oblast",
+   "country": "Russia",
+   "lat": 57.1,
+   "lon": 65.76,
+   "value": null,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-07-18",
+   "date_precision": "day",
+   "id": "noginsk",
+   "kind": "depot",
+   "title": "Noginsk oil depot",
+   "place": "Noginsk",
+   "region": "Moscow Oblast",
+   "country": "Russia",
+   "lat": 55.87,
+   "lon": 38.44,
+   "value": null,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-07-14",
+   "date_precision": "day",
+   "id": "afipsky",
+   "kind": "refinery",
+   "title": "Afipsky refinery",
+   "place": "Afipsky",
+   "region": "Krasnodar Krai",
+   "country": "Russia",
+   "lat": 44.89,
+   "lon": 38.84,
+   "value": 6.25,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-07-13",
+   "date_precision": "day",
+   "id": "salavat",
+   "kind": "refinery",
+   "title": "Gazprom Neftekhim Salavat",
+   "place": "Salavat",
+   "region": "Bashkortostan",
+   "country": "Russia",
+   "lat": 53.39,
+   "lon": 55.93,
+   "value": null,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-07-12",
+   "date_precision": "day",
+   "id": "syzran",
+   "kind": "refinery",
+   "title": "Syzran refinery",
+   "place": "Syzran",
+   "region": "Samara Oblast",
+   "country": "Russia",
+   "lat": 53.15,
+   "lon": 48.47,
+   "value": 9,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-07-10",
+   "date_precision": "day",
+   "id": "ilsky",
+   "kind": "refinery",
+   "title": "Ilsky refinery",
+   "place": "Ilsky",
+   "region": "Krasnodar Krai",
+   "country": "Russia",
+   "lat": 44.85,
+   "lon": 38.56,
+   "value": 6.6,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-07-10",
+   "date_precision": "day",
+   "id": "taganrog",
+   "kind": "terminal",
+   "title": "Taganrog oil terminal",
+   "place": "Taganrog",
+   "region": "Rostov Oblast",
+   "country": "Russia",
+   "lat": 47.21,
+   "lon": 38.95,
+   "value": 1.2,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-07-09",
+   "date_precision": "day",
+   "id": "kirishi",
+   "kind": "refinery",
+   "title": "Kirishi refinery (KINEF)",
+   "place": "Kirishi",
+   "region": "Leningrad Oblast",
+   "country": "Russia",
+   "lat": 59.47,
+   "lon": 32.03,
+   "value": 17.5,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-07-09",
+   "date_precision": "day",
+   "id": "tver",
+   "kind": "depot",
+   "title": "Tvernefteprodukt oil depot",
+   "place": "Tver",
+   "region": "Tver Oblast",
+   "country": "Russia",
+   "lat": 56.85,
+   "lon": 35.95,
+   "value": null,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-07-08",
+   "date_precision": "day",
+   "id": "taneco",
+   "kind": "refinery",
+   "title": "TANECO refinery",
+   "place": "Nizhnekamsk",
+   "region": "Tatarstan",
+   "country": "Russia",
+   "lat": 55.62,
+   "lon": 51.94,
+   "value": 17,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-07-08",
+   "date_precision": "day",
+   "id": "taif",
+   "kind": "refinery",
+   "title": "TAIF-NK refinery",
+   "place": "Nizhnekamsk",
+   "region": "Tatarstan",
+   "country": "Russia",
+   "lat": 55.65,
+   "lon": 51.83,
+   "value": 8.5,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-07-08",
+   "date_precision": "day",
+   "id": "saratov",
+   "kind": "refinery",
+   "title": "Saratov refinery",
+   "place": "Saratov",
+   "region": "Saratov Oblast",
+   "country": "Russia",
+   "lat": 51.49,
+   "lon": 46.07,
+   "value": 5.8,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-07-07",
+   "date_precision": "day",
+   "id": "taneco",
+   "kind": "refinery",
+   "title": "TANECO refinery",
+   "place": "Nizhnekamsk",
+   "region": "Tatarstan",
+   "country": "Russia",
+   "lat": 55.62,
+   "lon": 51.94,
+   "value": 17,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-07-07",
+   "date_precision": "day",
+   "id": "taif",
+   "kind": "refinery",
+   "title": "TAIF-NK refinery",
+   "place": "Nizhnekamsk",
+   "region": "Tatarstan",
+   "country": "Russia",
+   "lat": 55.65,
+   "lon": 51.83,
+   "value": 8.5,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-07-06",
+   "date_precision": "day",
+   "id": "omsk",
+   "kind": "refinery",
+   "title": "Omsk refinery",
+   "place": "Omsk",
+   "region": "Omsk Oblast",
+   "country": "Russia",
+   "lat": 55.08,
+   "lon": 73.24,
+   "value": 22,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-07-06",
+   "date_precision": "day",
+   "id": "yanos",
+   "kind": "refinery",
+   "title": "YANOS refinery",
+   "place": "Yaroslavl",
+   "region": "Yaroslavl Oblast",
+   "country": "Russia",
+   "lat": 57.55,
+   "lon": 39.97,
+   "value": 14.9,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-07-06",
+   "date_precision": "day",
+   "id": "ustluga",
+   "kind": "terminal",
+   "title": "Ust-Luga oil terminals",
+   "place": "Ust-Luga",
+   "region": "Leningrad Oblast",
+   "country": "Russia",
+   "lat": 59.69,
+   "lon": 28.42,
+   "value": 32.9,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-07-06",
+   "date_precision": "day",
+   "id": "vysotsk",
+   "kind": "terminal",
+   "title": "Vysotsk oil terminal",
+   "place": "Vysotsk",
+   "region": "Leningrad Oblast",
+   "country": "Russia",
+   "lat": 60.62,
+   "lon": 28.57,
+   "value": 9,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-07-04",
+   "date_precision": "day",
+   "id": "pot",
+   "kind": "terminal",
+   "title": "Petersburg Oil Terminal",
+   "place": "Saint Petersburg",
+   "region": "Leningrad Oblast",
+   "country": "Russia",
+   "lat": 59.88,
+   "lon": 30.22,
+   "value": 12.5,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-07-02",
+   "date_precision": "day",
+   "id": "kstovo",
+   "kind": "refinery",
+   "title": "NORSI refinery",
+   "place": "Kstovo",
+   "region": "Nizhny Novgorod Oblast",
+   "country": "Russia",
+   "lat": 56.17,
+   "lon": 44.13,
+   "value": 15,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-07-01",
+   "date_precision": "day",
+   "id": "unpz",
+   "kind": "refinery",
+   "title": "Bashneft-UNPZ refinery",
+   "place": "Ufa",
+   "region": "Bashkortostan",
+   "country": "Russia",
+   "lat": 54.82,
+   "lon": 56.07,
+   "value": 3.8,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-06-28",
+   "date_precision": "day",
+   "id": "slav",
+   "kind": "refinery",
+   "title": "Slavyansk ECO refinery",
+   "place": "Slavyansk-na-Kubani",
+   "region": "Krasnodar Krai",
+   "country": "Russia",
+   "lat": 45.25,
+   "lon": 38.12,
+   "value": 5.2,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-06-24",
+   "date_precision": "day",
+   "id": "kstovo",
+   "kind": "refinery",
+   "title": "NORSI refinery",
+   "place": "Kstovo",
+   "region": "Nizhny Novgorod Oblast",
+   "country": "Russia",
+   "lat": 56.17,
+   "lon": 44.13,
+   "value": 15,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-06-24",
+   "date_precision": "day",
+   "id": "yanos",
+   "kind": "refinery",
+   "title": "YANOS refinery",
+   "place": "Yaroslavl",
+   "region": "Yaroslavl Oblast",
+   "country": "Russia",
+   "lat": 57.55,
+   "lon": 39.97,
+   "value": 14.9,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-06-24",
+   "date_precision": "day",
+   "id": "slav",
+   "kind": "refinery",
+   "title": "Slavyansk ECO refinery",
+   "place": "Slavyansk-na-Kubani",
+   "region": "Krasnodar Krai",
+   "country": "Russia",
+   "lat": 45.25,
+   "lon": 38.12,
+   "value": 5.2,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-06-21",
+   "date_precision": "day",
+   "id": "kavkaz",
+   "kind": "terminal",
+   "title": "Port Kavkaz",
+   "place": "Chushka",
+   "region": "Krasnodar Krai",
+   "country": "Russia",
+   "lat": 45.34,
+   "lon": 36.67,
+   "value": 2.5,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-06-20",
+   "date_precision": "day",
+   "id": "antipinsky",
+   "kind": "refinery",
+   "title": "Antipinsky refinery",
+   "place": "Tyumen",
+   "region": "Tyumen Oblast",
+   "country": "Russia",
+   "lat": 57.1,
+   "lon": 65.76,
+   "value": null,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-06-20",
+   "date_precision": "day",
+   "id": "kavkaz",
+   "kind": "terminal",
+   "title": "Port Kavkaz",
+   "place": "Chushka",
+   "region": "Krasnodar Krai",
+   "country": "Russia",
+   "lat": 45.34,
+   "lon": 36.67,
+   "value": 2.5,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-06-18",
+   "date_precision": "day",
+   "id": "moscow",
+   "kind": "refinery",
+   "title": "Moscow refinery",
+   "place": "Kapotnya, Moscow",
+   "region": "Moscow",
+   "country": "Russia",
+   "lat": 55.64,
+   "lon": 37.8,
+   "value": null,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-06-13",
+   "date_precision": "day",
+   "id": "taman",
+   "kind": "terminal",
+   "title": "Port of Taman oil terminals",
+   "place": "Taman",
+   "region": "Krasnodar Krai",
+   "country": "Russia",
+   "lat": 45.14,
+   "lon": 36.7,
+   "value": 20,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-06-12",
+   "date_precision": "day",
+   "id": "moscow",
+   "kind": "refinery",
+   "title": "Moscow refinery",
+   "place": "Kapotnya, Moscow",
+   "region": "Moscow",
+   "country": "Russia",
+   "lat": 55.64,
+   "lon": 37.8,
+   "value": null,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-06-12",
+   "date_precision": "day",
+   "id": "taneco",
+   "kind": "refinery",
+   "title": "TANECO refinery",
+   "place": "Nizhnekamsk",
+   "region": "Tatarstan",
+   "country": "Russia",
+   "lat": 55.62,
+   "lon": 51.94,
+   "value": 17,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-06-11",
+   "date_precision": "day",
+   "id": "afipsky",
+   "kind": "refinery",
+   "title": "Afipsky refinery",
+   "place": "Afipsky",
+   "region": "Krasnodar Krai",
+   "country": "Russia",
+   "lat": 44.89,
+   "lon": 38.84,
+   "value": 6.25,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-06-10",
+   "date_precision": "day",
+   "id": "kuib",
+   "kind": "refinery",
+   "title": "Kuibyshev refinery",
+   "place": "Samara",
+   "region": "Samara Oblast",
+   "country": "Russia",
+   "lat": 53.13,
+   "lon": 50.09,
+   "value": 4.7,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-06-09",
+   "date_precision": "day",
+   "id": "kuib",
+   "kind": "refinery",
+   "title": "Kuibyshev refinery",
+   "place": "Samara",
+   "region": "Samara Oblast",
+   "country": "Russia",
+   "lat": 53.13,
+   "lon": 50.09,
+   "value": 4.7,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-06-08",
+   "date_precision": "day",
+   "id": "shesk",
+   "kind": "terminal",
+   "title": "Sheskharis terminal and Grushovaya depot",
+   "place": "Novorossiysk",
+   "region": "Krasnodar Krai",
+   "country": "Russia",
+   "lat": 44.71,
+   "lon": 37.8,
+   "value": 19.8,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-06-03",
+   "date_precision": "day",
+   "id": "pot",
+   "kind": "terminal",
+   "title": "Petersburg Oil Terminal",
+   "place": "Saint Petersburg",
+   "region": "Leningrad Oblast",
+   "country": "Russia",
+   "lat": 59.88,
+   "lon": 30.22,
+   "value": 12.5,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-06-02",
+   "date_precision": "day",
+   "id": "novokuib",
+   "kind": "refinery",
+   "title": "Novokuibyshevsk refinery",
+   "place": "Novokuibyshevsk",
+   "region": "Samara Oblast",
+   "country": "Russia",
+   "lat": 53.1,
+   "lon": 49.92,
+   "value": 5.74,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-06-02",
+   "date_precision": "day",
+   "id": "ilsky",
+   "kind": "refinery",
+   "title": "Ilsky refinery",
+   "place": "Ilsky",
+   "region": "Krasnodar Krai",
+   "country": "Russia",
+   "lat": 44.85,
+   "lon": 38.56,
+   "value": 6.6,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-06-01",
+   "date_precision": "day",
+   "id": "volgograd",
+   "kind": "refinery",
+   "title": "Volgograd refinery",
+   "place": "Volgograd",
+   "region": "Volgograd Oblast",
+   "country": "Russia",
+   "lat": 48.5,
+   "lon": 44.58,
+   "value": 13.7,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-06-01",
+   "date_precision": "month",
+   "id": "rybinsk",
+   "kind": "depot",
+   "title": "Rosreserv oil depot",
+   "place": "Rybinsk",
+   "region": "Yaroslavl Oblast",
+   "country": "Russia",
+   "lat": 58.05,
+   "lon": 38.83,
+   "value": null,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://www.globalsecurity.org/wmd/library/news/ukraine/2026/07/ukraine-260702-ukraine-mod01.htm",
+     "name": "Ukraine Ministry of Defence — June strike summary"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-05-30",
+   "date_precision": "day",
+   "id": "saratov",
+   "kind": "refinery",
+   "title": "Saratov refinery",
+   "place": "Saratov",
+   "region": "Saratov Oblast",
+   "country": "Russia",
+   "lat": 51.49,
+   "lon": 46.07,
+   "value": 5.8,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-05-27",
+   "date_precision": "day",
+   "id": "tuapse",
+   "kind": "refinery",
+   "title": "Tuapse refinery",
+   "place": "Tuapse",
+   "region": "Krasnodar Krai",
+   "country": "Russia",
+   "lat": 44.1,
+   "lon": 39.08,
+   "value": 12,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-05-26",
+   "date_precision": "day",
+   "id": "tuapse",
+   "kind": "refinery",
+   "title": "Tuapse refinery",
+   "place": "Tuapse",
+   "region": "Krasnodar Krai",
+   "country": "Russia",
+   "lat": 44.1,
+   "lon": 39.08,
+   "value": 12,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-05-23",
+   "date_precision": "day",
+   "id": "shesk",
+   "kind": "terminal",
+   "title": "Sheskharis terminal and Grushovaya depot",
+   "place": "Novorossiysk",
+   "region": "Krasnodar Krai",
+   "country": "Russia",
+   "lat": 44.71,
+   "lon": 37.8,
+   "value": 19.8,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-05-21",
+   "date_precision": "day",
+   "id": "syzran",
+   "kind": "refinery",
+   "title": "Syzran refinery",
+   "place": "Syzran",
+   "region": "Samara Oblast",
+   "country": "Russia",
+   "lat": 53.15,
+   "lon": 48.47,
+   "value": 9,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-05-20",
+   "date_precision": "day",
+   "id": "kstovo",
+   "kind": "refinery",
+   "title": "NORSI refinery",
+   "place": "Kstovo",
+   "region": "Nizhny Novgorod Oblast",
+   "country": "Russia",
+   "lat": 56.17,
+   "lon": 44.13,
+   "value": 15,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-05-17",
+   "date_precision": "day",
+   "id": "moscow",
+   "kind": "refinery",
+   "title": "Moscow refinery",
+   "place": "Kapotnya, Moscow",
+   "region": "Moscow",
+   "country": "Russia",
+   "lat": 55.64,
+   "lon": 37.8,
+   "value": null,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-05-15",
+   "date_precision": "day",
+   "id": "ryazan",
+   "kind": "refinery",
+   "title": "Ryazan refinery",
+   "place": "Ryazan",
+   "region": "Ryazan Oblast",
+   "country": "Russia",
+   "lat": 54.58,
+   "lon": 39.79,
+   "value": 13.1,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-05-13",
+   "date_precision": "day",
+   "id": "taman",
+   "kind": "terminal",
+   "title": "Port of Taman oil terminals",
+   "place": "Taman",
+   "region": "Krasnodar Krai",
+   "country": "Russia",
+   "lat": 45.14,
+   "lon": 36.7,
+   "value": 20,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-05-07",
+   "date_precision": "day",
+   "id": "perm",
+   "kind": "refinery",
+   "title": "Perm refinery",
+   "place": "Perm",
+   "region": "Perm Krai",
+   "country": "Russia",
+   "lat": 57.92,
+   "lon": 56.13,
+   "value": 12.6,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-05-05",
+   "date_precision": "day",
+   "id": "kirishi",
+   "kind": "refinery",
+   "title": "Kirishi refinery (KINEF)",
+   "place": "Kirishi",
+   "region": "Leningrad Oblast",
+   "country": "Russia",
+   "lat": 59.47,
+   "lon": 32.03,
+   "value": 17.5,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-05-03",
+   "date_precision": "day",
+   "id": "primorsk",
+   "kind": "terminal",
+   "title": "Primorsk oil port",
+   "place": "Primorsk",
+   "region": "Leningrad Oblast",
+   "country": "Russia",
+   "lat": 60.36,
+   "lon": 28.67,
+   "value": 60,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-05-01",
+   "date_precision": "day",
+   "id": "tuapse",
+   "kind": "refinery",
+   "title": "Tuapse refinery",
+   "place": "Tuapse",
+   "region": "Krasnodar Krai",
+   "country": "Russia",
+   "lat": 44.1,
+   "lon": 39.08,
+   "value": 12,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-04-29",
+   "date_precision": "day",
+   "id": "perm",
+   "kind": "refinery",
+   "title": "Perm refinery",
+   "place": "Perm",
+   "region": "Perm Krai",
+   "country": "Russia",
+   "lat": 57.92,
+   "lon": 56.13,
+   "value": 12.6,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-04-28",
+   "date_precision": "day",
+   "id": "tuapse",
+   "kind": "refinery",
+   "title": "Tuapse refinery",
+   "place": "Tuapse",
+   "region": "Krasnodar Krai",
+   "country": "Russia",
+   "lat": 44.1,
+   "lon": 39.08,
+   "value": 12,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-04-20",
+   "date_precision": "day",
+   "id": "tuapse",
+   "kind": "refinery",
+   "title": "Tuapse refinery",
+   "place": "Tuapse",
+   "region": "Krasnodar Krai",
+   "country": "Russia",
+   "lat": 44.1,
+   "lon": 39.08,
+   "value": 12,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-04-18",
+   "date_precision": "day",
+   "id": "syzran",
+   "kind": "refinery",
+   "title": "Syzran refinery",
+   "place": "Syzran",
+   "region": "Samara Oblast",
+   "country": "Russia",
+   "lat": 53.15,
+   "lon": 48.47,
+   "value": 9,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-04-18",
+   "date_precision": "day",
+   "id": "vysotsk",
+   "kind": "terminal",
+   "title": "Vysotsk oil terminal",
+   "place": "Vysotsk",
+   "region": "Leningrad Oblast",
+   "country": "Russia",
+   "lat": 60.62,
+   "lon": 28.57,
+   "value": 9,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-04-16",
+   "date_precision": "day",
+   "id": "tuapse",
+   "kind": "refinery",
+   "title": "Tuapse refinery",
+   "place": "Tuapse",
+   "region": "Krasnodar Krai",
+   "country": "Russia",
+   "lat": 44.1,
+   "lon": 39.08,
+   "value": 12,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-04-06",
+   "date_precision": "day",
+   "id": "shesk",
+   "kind": "terminal",
+   "title": "Sheskharis terminal and Grushovaya depot",
+   "place": "Novorossiysk",
+   "region": "Krasnodar Krai",
+   "country": "Russia",
+   "lat": 44.71,
+   "lon": 37.8,
+   "value": 19.8,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-04-05",
+   "date_precision": "day",
+   "id": "kstovo",
+   "kind": "refinery",
+   "title": "NORSI refinery",
+   "place": "Kstovo",
+   "region": "Nizhny Novgorod Oblast",
+   "country": "Russia",
+   "lat": 56.17,
+   "lon": 44.13,
+   "value": 15,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-04-05",
+   "date_precision": "day",
+   "id": "primorsk",
+   "kind": "terminal",
+   "title": "Primorsk oil port",
+   "place": "Primorsk",
+   "region": "Leningrad Oblast",
+   "country": "Russia",
+   "lat": 60.36,
+   "lon": 28.67,
+   "value": 60,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-04-02",
+   "date_precision": "day",
+   "id": "novoil",
+   "kind": "refinery",
+   "title": "Bashneft-Novoil refinery",
+   "place": "Ufa",
+   "region": "Bashkortostan",
+   "country": "Russia",
+   "lat": 54.79,
+   "lon": 56.1,
+   "value": 3.8,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-04-01",
+   "date_precision": "month",
+   "id": "novokuib",
+   "kind": "refinery",
+   "title": "Novokuibyshevsk refinery",
+   "place": "Novokuibyshevsk",
+   "region": "Samara Oblast",
+   "country": "Russia",
+   "lat": 53.1,
+   "lon": 49.92,
+   "value": 5.74,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://mod.gov.ua/en/news/the-urals-no-longer-a-rear-area-in-april-ukrainian-deep-strike-operations-hit-14-refineries-and-terminals-2-plants-as-well-as-russian-vessels-and-aircraft",
+     "name": "Ukraine Ministry of Defence — April strike summary"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-04-01",
+   "date_precision": "day",
+   "id": "novoil",
+   "kind": "refinery",
+   "title": "Bashneft-Novoil refinery",
+   "place": "Ufa",
+   "region": "Bashkortostan",
+   "country": "Russia",
+   "lat": 54.79,
+   "lon": 56.1,
+   "value": 3.8,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-04-01",
+   "date_precision": "month",
+   "id": "orsk",
+   "kind": "refinery",
+   "title": "Orsk refinery",
+   "place": "Orsk",
+   "region": "Orenburg Oblast",
+   "country": "Russia",
+   "lat": 51.25,
+   "lon": 58.52,
+   "value": 6.6,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://mod.gov.ua/en/news/the-urals-no-longer-a-rear-area-in-april-ukrainian-deep-strike-operations-hit-14-refineries-and-terminals-2-plants-as-well-as-russian-vessels-and-aircraft",
+     "name": "Ukraine Ministry of Defence — April strike summary"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-04-01",
+   "date_precision": "month",
+   "id": "tikh",
+   "kind": "pumping",
+   "title": "Tikhoretsk oil pumping station",
+   "place": "Tikhoretsk",
+   "region": "Krasnodar Krai",
+   "country": "Russia",
+   "lat": 45.85,
+   "lon": 40.12,
+   "value": 45,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://mod.gov.ua/en/news/the-urals-no-longer-a-rear-area-in-april-ukrainian-deep-strike-operations-hit-14-refineries-and-terminals-2-plants-as-well-as-russian-vessels-and-aircraft",
+     "name": "Ukraine Ministry of Defence — April strike summary"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-03-31",
+   "date_precision": "day",
+   "id": "ustluga",
+   "kind": "terminal",
+   "title": "Ust-Luga oil terminals",
+   "place": "Ust-Luga",
+   "region": "Leningrad Oblast",
+   "country": "Russia",
+   "lat": 59.69,
+   "lon": 28.42,
+   "value": 32.9,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-03-29",
+   "date_precision": "day",
+   "id": "ustluga",
+   "kind": "terminal",
+   "title": "Ust-Luga oil terminals",
+   "place": "Ust-Luga",
+   "region": "Leningrad Oblast",
+   "country": "Russia",
+   "lat": 59.69,
+   "lon": 28.42,
+   "value": 32.9,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-03-27",
+   "date_precision": "day",
+   "id": "ustluga",
+   "kind": "terminal",
+   "title": "Ust-Luga oil terminals",
+   "place": "Ust-Luga",
+   "region": "Leningrad Oblast",
+   "country": "Russia",
+   "lat": 59.69,
+   "lon": 28.42,
+   "value": 32.9,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-03-26",
+   "date_precision": "day",
+   "id": "kirishi",
+   "kind": "refinery",
+   "title": "Kirishi refinery (KINEF)",
+   "place": "Kirishi",
+   "region": "Leningrad Oblast",
+   "country": "Russia",
+   "lat": 59.47,
+   "lon": 32.03,
+   "value": 17.5,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-03-25",
+   "date_precision": "day",
+   "id": "primorsk",
+   "kind": "terminal",
+   "title": "Primorsk oil port",
+   "place": "Primorsk",
+   "region": "Leningrad Oblast",
+   "country": "Russia",
+   "lat": 60.36,
+   "lon": 28.67,
+   "value": 60,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-03-25",
+   "date_precision": "day",
+   "id": "ustluga",
+   "kind": "terminal",
+   "title": "Ust-Luga oil terminals",
+   "place": "Ust-Luga",
+   "region": "Leningrad Oblast",
+   "country": "Russia",
+   "lat": 59.69,
+   "lon": 28.42,
+   "value": 32.9,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-03-23",
+   "date_precision": "day",
+   "id": "primorsk",
+   "kind": "terminal",
+   "title": "Primorsk oil port",
+   "place": "Primorsk",
+   "region": "Leningrad Oblast",
+   "country": "Russia",
+   "lat": 60.36,
+   "lon": 28.67,
+   "value": 60,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-03-22",
+   "date_precision": "day",
+   "id": "primorsk",
+   "kind": "terminal",
+   "title": "Primorsk oil port",
+   "place": "Primorsk",
+   "region": "Leningrad Oblast",
+   "country": "Russia",
+   "lat": 60.36,
+   "lon": 28.67,
+   "value": 60,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-03-22",
+   "date_precision": "day",
+   "id": "ustluga",
+   "kind": "terminal",
+   "title": "Ust-Luga oil terminals",
+   "place": "Ust-Luga",
+   "region": "Leningrad Oblast",
+   "country": "Russia",
+   "lat": 59.69,
+   "lon": 28.42,
+   "value": 32.9,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-03-14",
+   "date_precision": "day",
+   "id": "afipsky",
+   "kind": "refinery",
+   "title": "Afipsky refinery",
+   "place": "Afipsky",
+   "region": "Krasnodar Krai",
+   "country": "Russia",
+   "lat": 44.89,
+   "lon": 38.84,
+   "value": 6.25,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-03-12",
+   "date_precision": "day",
+   "id": "tikh",
+   "kind": "pumping",
+   "title": "Tikhoretsk oil pumping station",
+   "place": "Tikhoretsk",
+   "region": "Krasnodar Krai",
+   "country": "Russia",
+   "lat": 45.85,
+   "lon": 40.12,
+   "value": 45,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-03-08",
+   "date_precision": "day",
+   "id": "kirishi",
+   "kind": "refinery",
+   "title": "Kirishi refinery (KINEF)",
+   "place": "Kirishi",
+   "region": "Leningrad Oblast",
+   "country": "Russia",
+   "lat": 59.47,
+   "lon": 32.03,
+   "value": 17.5,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-03-02",
+   "date_precision": "day",
+   "id": "shesk",
+   "kind": "terminal",
+   "title": "Sheskharis terminal and Grushovaya depot",
+   "place": "Novorossiysk",
+   "region": "Krasnodar Krai",
+   "country": "Russia",
+   "lat": 44.71,
+   "lon": 37.8,
+   "value": 19.8,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-02-24",
+   "date_precision": "day",
+   "id": "ryazan",
+   "kind": "refinery",
+   "title": "Ryazan refinery",
+   "place": "Ryazan",
+   "region": "Ryazan Oblast",
+   "country": "Russia",
+   "lat": 54.58,
+   "lon": 39.79,
+   "value": 13.1,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-02-12",
+   "date_precision": "day",
+   "id": "ukhta",
+   "kind": "refinery",
+   "title": "Ukhta refinery",
+   "place": "Ukhta",
+   "region": "Komi Republic",
+   "country": "Russia",
+   "lat": 63.56,
+   "lon": 53.75,
+   "value": 3,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-02-11",
+   "date_precision": "day",
+   "id": "volgograd",
+   "kind": "refinery",
+   "title": "Volgograd refinery",
+   "place": "Volgograd",
+   "region": "Volgograd Oblast",
+   "country": "Russia",
+   "lat": 48.5,
+   "lon": 44.58,
+   "value": 13.7,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-02-01",
+   "date_precision": "month",
+   "id": "ilsky",
+   "kind": "refinery",
+   "title": "Ilsky refinery",
+   "place": "Ilsky",
+   "region": "Krasnodar Krai",
+   "country": "Russia",
+   "lat": 44.85,
+   "lon": 38.56,
+   "value": 6.6,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://mod.gov.ua/en/news/defence-forces-struck-13-oil-and-gas-infrastructure-facilities-in-russia-in-january-february",
+     "name": "Ukraine Ministry of Defence — January–February strike summary"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-02-01",
+   "date_precision": "month",
+   "id": "slav",
+   "kind": "refinery",
+   "title": "Slavyansk ECO refinery",
+   "place": "Slavyansk-na-Kubani",
+   "region": "Krasnodar Krai",
+   "country": "Russia",
+   "lat": 45.25,
+   "lon": 38.12,
+   "value": 5.2,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://mod.gov.ua/en/news/defence-forces-struck-13-oil-and-gas-infrastructure-facilities-in-russia-in-january-february",
+     "name": "Ukraine Ministry of Defence — January–February strike summary"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-02-01",
+   "date_precision": "month",
+   "id": "taman",
+   "kind": "terminal",
+   "title": "Port of Taman oil terminals",
+   "place": "Taman",
+   "region": "Krasnodar Krai",
+   "country": "Russia",
+   "lat": 45.14,
+   "lon": 36.7,
+   "value": 20,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://mod.gov.ua/en/news/defence-forces-struck-13-oil-and-gas-infrastructure-facilities-in-russia-in-january-february",
+     "name": "Ukraine Ministry of Defence — January–February strike summary"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2025-12-17",
+   "date_precision": "day",
+   "id": "slav",
+   "kind": "refinery",
+   "title": "Slavyansk ECO refinery",
+   "place": "Slavyansk-na-Kubani",
+   "region": "Krasnodar Krai",
+   "country": "Russia",
+   "lat": 45.25,
+   "lon": 38.12,
+   "value": 5.2,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2025-12-12",
+   "date_precision": "day",
+   "id": "yanos",
+   "kind": "refinery",
+   "title": "YANOS refinery",
+   "place": "Yaroslavl",
+   "region": "Yaroslavl Oblast",
+   "country": "Russia",
+   "lat": 57.55,
+   "lon": 39.97,
+   "value": 14.9,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2025-11-29",
+   "date_precision": "day",
+   "id": "afipsky",
+   "kind": "refinery",
+   "title": "Afipsky refinery",
+   "place": "Afipsky",
+   "region": "Krasnodar Krai",
+   "country": "Russia",
+   "lat": 44.89,
+   "lon": 38.84,
+   "value": 6.25,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2025-11-29",
+   "date_precision": "day",
+   "id": "cpc",
+   "kind": "terminal",
+   "title": "CPC marine terminal",
+   "place": "Yuzhnaya Ozereyevka",
+   "region": "Krasnodar Krai",
+   "country": "Russia",
+   "lat": 44.67,
+   "lon": 37.65,
+   "value": 48,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2025-11-21",
+   "date_precision": "day",
+   "id": "saratov",
+   "kind": "refinery",
+   "title": "Saratov refinery",
+   "place": "Saratov",
+   "region": "Saratov Oblast",
+   "country": "Russia",
+   "lat": 51.49,
+   "lon": 46.07,
+   "value": 5.8,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2025-11-15",
+   "date_precision": "day",
+   "id": "ryazan",
+   "kind": "refinery",
+   "title": "Ryazan refinery",
+   "place": "Ryazan",
+   "region": "Ryazan Oblast",
+   "country": "Russia",
+   "lat": 54.58,
+   "lon": 39.79,
+   "value": 13.1,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2025-11-02",
+   "date_precision": "day",
+   "id": "tuapse",
+   "kind": "refinery",
+   "title": "Tuapse refinery",
+   "place": "Tuapse",
+   "region": "Krasnodar Krai",
+   "country": "Russia",
+   "lat": 44.1,
+   "lon": 39.08,
+   "value": 12,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2025-10-23",
+   "date_precision": "day",
+   "id": "ryazan",
+   "kind": "refinery",
+   "title": "Ryazan refinery",
+   "place": "Ryazan",
+   "region": "Ryazan Oblast",
+   "country": "Russia",
+   "lat": 54.58,
+   "lon": 39.79,
+   "value": 13.1,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2025-10-19",
+   "date_precision": "day",
+   "id": "novokuib",
+   "kind": "refinery",
+   "title": "Novokuibyshevsk refinery",
+   "place": "Novokuibyshevsk",
+   "region": "Samara Oblast",
+   "country": "Russia",
+   "lat": 53.1,
+   "lon": 49.92,
+   "value": 5.74,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2025-10-11",
+   "date_precision": "day",
+   "id": "unpz",
+   "kind": "refinery",
+   "title": "Bashneft-UNPZ refinery",
+   "place": "Ufa",
+   "region": "Bashkortostan",
+   "country": "Russia",
+   "lat": 54.82,
+   "lon": 56.07,
+   "value": 3.8,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2025-10-06",
+   "date_precision": "day",
+   "id": "tuapse",
+   "kind": "refinery",
+   "title": "Tuapse refinery",
+   "place": "Tuapse",
+   "region": "Krasnodar Krai",
+   "country": "Russia",
+   "lat": 44.1,
+   "lon": 39.08,
+   "value": 12,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2025-10-04",
+   "date_precision": "day",
+   "id": "kirishi",
+   "kind": "refinery",
+   "title": "Kirishi refinery (KINEF)",
+   "place": "Kirishi",
+   "region": "Leningrad Oblast",
+   "country": "Russia",
+   "lat": 59.47,
+   "lon": 32.03,
+   "value": 17.5,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2025-10-03",
+   "date_precision": "day",
+   "id": "orsk",
+   "kind": "refinery",
+   "title": "Orsk refinery",
+   "place": "Orsk",
+   "region": "Orenburg Oblast",
+   "country": "Russia",
+   "lat": 51.25,
+   "lon": 58.52,
+   "value": 6.6,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://docs.iza.org/dp18772.pdf",
+     "name": "IZA Institute of Labor Economics — The Cost of Industrial Destruction (DP 18772)"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2025-10-01",
+   "date_precision": "day",
+   "id": "yanos",
+   "kind": "refinery",
+   "title": "YANOS refinery",
+   "place": "Yaroslavl",
+   "region": "Yaroslavl Oblast",
+   "country": "Russia",
+   "lat": 57.55,
+   "lon": 39.97,
+   "value": 14.9,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2025-09-24",
+   "date_precision": "day",
+   "id": "salavat",
+   "kind": "refinery",
+   "title": "Gazprom Neftekhim Salavat",
+   "place": "Salavat",
+   "region": "Bashkortostan",
+   "country": "Russia",
+   "lat": 53.39,
+   "lon": 55.93,
+   "value": null,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2025-09-20",
+   "date_precision": "day",
+   "id": "novokuib",
+   "kind": "refinery",
+   "title": "Novokuibyshevsk refinery",
+   "place": "Novokuibyshevsk",
+   "region": "Samara Oblast",
+   "country": "Russia",
+   "lat": 53.1,
+   "lon": 49.92,
+   "value": 5.74,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2025-09-18",
+   "date_precision": "day",
+   "id": "salavat",
+   "kind": "refinery",
+   "title": "Gazprom Neftekhim Salavat",
+   "place": "Salavat",
+   "region": "Bashkortostan",
+   "country": "Russia",
+   "lat": 53.39,
+   "lon": 55.93,
+   "value": null,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2025-09-14",
+   "date_precision": "day",
+   "id": "kirishi",
+   "kind": "refinery",
+   "title": "Kirishi refinery (KINEF)",
+   "place": "Kirishi",
+   "region": "Leningrad Oblast",
+   "country": "Russia",
+   "lat": 59.47,
+   "lon": 32.03,
+   "value": 17.5,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2025-09-12",
+   "date_precision": "day",
+   "id": "primorsk",
+   "kind": "terminal",
+   "title": "Primorsk oil port",
+   "place": "Primorsk",
+   "region": "Leningrad Oblast",
+   "country": "Russia",
+   "lat": 60.36,
+   "lon": 28.67,
+   "value": 60,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2025-09-05",
+   "date_precision": "day",
+   "id": "ryazan",
+   "kind": "refinery",
+   "title": "Ryazan refinery",
+   "place": "Ryazan",
+   "region": "Ryazan Oblast",
+   "country": "Russia",
+   "lat": 54.58,
+   "lon": 39.79,
+   "value": 13.1,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2025-08-30",
+   "date_precision": "day",
+   "id": "krasnodar",
+   "kind": "refinery",
+   "title": "Krasnodar refinery",
+   "place": "Krasnodar",
+   "region": "Krasnodar Krai",
+   "country": "Russia",
+   "lat": 45.03,
+   "lon": 39.05,
+   "value": 3,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2025-08-24",
+   "date_precision": "day",
+   "id": "ustluga",
+   "kind": "terminal",
+   "title": "Ust-Luga oil terminals",
+   "place": "Ust-Luga",
+   "region": "Leningrad Oblast",
+   "country": "Russia",
+   "lat": 59.69,
+   "lon": 28.42,
+   "value": 32.9,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2025-08-07",
+   "date_precision": "day",
+   "id": "afipsky",
+   "kind": "refinery",
+   "title": "Afipsky refinery",
+   "place": "Afipsky",
+   "region": "Krasnodar Krai",
+   "country": "Russia",
+   "lat": 44.89,
+   "lon": 38.84,
+   "value": 6.25,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2025-06-25",
+   "date_precision": "day",
+   "id": "unpz",
+   "kind": "refinery",
+   "title": "Bashneft-UNPZ refinery",
+   "place": "Ufa",
+   "region": "Bashkortostan",
+   "country": "Russia",
+   "lat": 54.82,
+   "lon": 56.07,
+   "value": 3.8,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2025-03-14",
+   "date_precision": "day",
+   "id": "tuapse",
+   "kind": "refinery",
+   "title": "Tuapse refinery",
+   "place": "Tuapse",
+   "region": "Krasnodar Krai",
+   "country": "Russia",
+   "lat": 44.1,
+   "lon": 39.08,
+   "value": 12,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2025-03-03",
+   "date_precision": "day",
+   "id": "unpz",
+   "kind": "refinery",
+   "title": "Bashneft-UNPZ refinery",
+   "place": "Ufa",
+   "region": "Bashkortostan",
+   "country": "Russia",
+   "lat": 54.82,
+   "lon": 56.07,
+   "value": 3.8,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2025-02-20",
+   "date_precision": "day",
+   "id": "ryazan",
+   "kind": "refinery",
+   "title": "Ryazan refinery",
+   "place": "Ryazan",
+   "region": "Ryazan Oblast",
+   "country": "Russia",
+   "lat": 54.58,
+   "lon": 39.79,
+   "value": 13.1,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2025-02-10",
+   "date_precision": "day",
+   "id": "afipsky",
+   "kind": "refinery",
+   "title": "Afipsky refinery",
+   "place": "Afipsky",
+   "region": "Krasnodar Krai",
+   "country": "Russia",
+   "lat": 44.89,
+   "lon": 38.84,
+   "value": 6.25,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2025-01-24",
+   "date_precision": "day",
+   "id": "ryazan",
+   "kind": "refinery",
+   "title": "Ryazan refinery",
+   "place": "Ryazan",
+   "region": "Ryazan Oblast",
+   "country": "Russia",
+   "lat": 54.58,
+   "lon": 39.79,
+   "value": 13.1,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2024-07-22",
+   "date_precision": "day",
+   "id": "tuapse",
+   "kind": "refinery",
+   "title": "Tuapse refinery",
+   "place": "Tuapse",
+   "region": "Krasnodar Krai",
+   "country": "Russia",
+   "lat": 44.1,
+   "lon": 39.08,
+   "value": 12,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2024-06-13",
+   "date_precision": "day",
+   "id": "taman",
+   "kind": "terminal",
+   "title": "Port of Taman oil terminals",
+   "place": "Taman",
+   "region": "Krasnodar Krai",
+   "country": "Russia",
+   "lat": 45.14,
+   "lon": 36.7,
+   "value": 20,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2024-05-17",
+   "date_precision": "day",
+   "id": "tuapse",
+   "kind": "refinery",
+   "title": "Tuapse refinery",
+   "place": "Tuapse",
+   "region": "Krasnodar Krai",
+   "country": "Russia",
+   "lat": 44.1,
+   "lon": 39.08,
+   "value": 12,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2024-05-17",
+   "date_precision": "day",
+   "id": "shesk",
+   "kind": "terminal",
+   "title": "Sheskharis terminal and Grushovaya depot",
+   "place": "Novorossiysk",
+   "region": "Krasnodar Krai",
+   "country": "Russia",
+   "lat": 44.71,
+   "lon": 37.8,
+   "value": 19.8,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2024-05-09",
+   "date_precision": "day",
+   "id": "salavat",
+   "kind": "refinery",
+   "title": "Gazprom Neftekhim Salavat",
+   "place": "Salavat",
+   "region": "Bashkortostan",
+   "country": "Russia",
+   "lat": 53.39,
+   "lon": 55.93,
+   "value": null,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2024-03-01",
+   "date_precision": "month",
+   "id": "kirishi",
+   "kind": "refinery",
+   "title": "Kirishi refinery (KINEF)",
+   "place": "Kirishi",
+   "region": "Leningrad Oblast",
+   "country": "Russia",
+   "lat": 59.47,
+   "lon": 32.03,
+   "value": 17.5,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2024-01-25",
+   "date_precision": "day",
+   "id": "tuapse",
+   "kind": "refinery",
+   "title": "Tuapse refinery",
+   "place": "Tuapse",
+   "region": "Krasnodar Krai",
+   "country": "Russia",
+   "lat": 44.1,
+   "lon": 39.08,
+   "value": 12,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2024-01-24",
+   "date_precision": "day",
+   "id": "tuapse",
+   "kind": "refinery",
+   "title": "Tuapse refinery",
+   "place": "Tuapse",
+   "region": "Krasnodar Krai",
+   "country": "Russia",
+   "lat": 44.1,
+   "lon": 39.08,
+   "value": 12,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2024-01-21",
+   "date_precision": "day",
+   "id": "ustluga",
+   "kind": "terminal",
+   "title": "Ust-Luga oil terminals",
+   "place": "Ust-Luga",
+   "region": "Leningrad Oblast",
+   "country": "Russia",
+   "lat": 59.69,
+   "lon": 28.42,
+   "value": 32.9,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2024-01-18",
+   "date_precision": "day",
+   "id": "pot",
+   "kind": "terminal",
+   "title": "Petersburg Oil Terminal",
+   "place": "Saint Petersburg",
+   "region": "Leningrad Oblast",
+   "country": "Russia",
+   "lat": 59.88,
+   "lon": 30.22,
+   "value": 12.5,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_strike_campaign",
+     "name": "Wikipedia — Deep strike campaign: list of oil facilities hit"
+    }
+   ],
+   "article": null
+  }
+ ]
+}

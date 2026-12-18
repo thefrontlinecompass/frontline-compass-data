@@ -1,0 +1,649 @@
+{
+ "publisher": "Frontline Compass",
+ "website": "https://thefrontlinecompass.com",
+ "licence_note": "Headlines, summaries and key facts may be quoted with credit to Frontline Compass and a link to the article URL. Tracker data is CC BY 4.0.",
+ "docs": "https://thefrontlinecompass.com/api/v1/",
+ "dataset": "Russian hybrid incidents on NATO’s eastern flank",
+ "description": "Airspace violations, undersea cable and pipeline damage, sabotage, arrests and border measures, with dates, locations and sources.",
+ "licence": "CC BY 4.0 — credit \"Frontline Compass\" with a link to the tracker page",
+ "tracker_page": "https://thefrontlinecompass.com/trackers/eastern-flank-incidents/",
+ "count": 28,
+ "items": [
+  {
+   "date": "2026-12-15",
+   "date_precision": "day",
+   "id": "moldova-drone-transnistria-dec15",
+   "kind": "air",
+   "title": "Drone crosses Moldovan airspace over Transnistria",
+   "place": "Rîbnița",
+   "region": null,
+   "country": "Moldova",
+   "lat": 47.77,
+   "lon": 29,
+   "value": null,
+   "summary": "Moldova's Defence Ministry said a drone flew over Transnistria for 12 minutes during a Russian attack on Ukraine before returning to Ukrainian airspace.",
+   "sources": [
+    {
+     "url": "https://en.lb.ua/news/2026/12/15/54700_drone_breaches_moldovas_airspace.html",
+     "name": "LB.ua — Drone breaches Moldova's airspace"
+    },
+    {
+     "url": "https://ua.news/en/world/bezpilotnik-pid-chas-rosiiskoyi-ataki-zaletiv-u-povitrianii-prostir-moldovi",
+     "name": "UA.NEWS — During a Russian attack, a drone entered Moldovan airspace"
+    }
+   ],
+   "article": "https://thefrontlinecompass.com/news/ukraine-war-briefing-2026-12-16/"
+  },
+  {
+   "date": "2026-12-15",
+   "date_precision": "day",
+   "id": "romania-aerial-objects-dec15",
+   "kind": "air",
+   "title": "Romania scrambles F-16s after two aerial objects enter its airspace",
+   "place": "Sighetu Marmației",
+   "region": null,
+   "country": "Romania",
+   "lat": 47.93,
+   "lon": 23.89,
+   "value": null,
+   "summary": "Romania's Defence Ministry said two objects entered its airspace and pilots reported they looked like weather balloons; their origin was not given.",
+   "sources": [
+    {
+     "url": "https://wtbx.com/2026/12/15/romania-scrambles-fighter-jets-after-two-aerial-targets-breach-national-airspace/",
+     "name": "Reuters via WTBX — Romania scrambles fighter jets after two aerial targets breach national airspace"
+    },
+    {
+     "url": "https://en.lb.ua/news/2026/12/15/54706_romania_scrambles_fighter_jets.html",
+     "name": "LB.ua — Romania scrambles fighter jets over aerial object near Ukrainian border"
+    }
+   ],
+   "article": "https://thefrontlinecompass.com/news/ukraine-war-briefing-2026-12-16/"
+  },
+  {
+   "date": "2026-12-01",
+   "date_precision": "day",
+   "id": "estonia-border-closed",
+   "kind": "border",
+   "title": "Estonia closes all road crossings with Russia",
+   "place": "Narva",
+   "region": null,
+   "country": "Estonia",
+   "lat": 59.38,
+   "lon": 28.19,
+   "value": null,
+   "summary": "The crossings at Narva, Luhamaa, Koidula and Saatse closed for at least six months.",
+   "sources": [
+    {
+     "url": "https://bernama.com/en/news.php?id=2642100",
+     "name": "Bernama (dpa) — Estonia closes border crossings"
+    },
+    {
+     "url": "https://www.aljazeera.com/news/2026/12/1/why-is-estonia-closing-all-border-crossings-with-russia",
+     "name": "Al Jazeera — Why is Estonia closing its border?"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-11-20",
+   "date_precision": "day",
+   "id": "poland-missiles-nov",
+   "kind": "air",
+   "title": "Two Russian missiles and a drone crash in south-east Poland",
+   "place": "Bilgoraj county and Podkarpackie",
+   "region": null,
+   "country": "Poland",
+   "lat": 50.55,
+   "lon": 22.85,
+   "value": null,
+   "summary": "They fell near a Coalition of the Willing exercise. Tusk called it an intentional provocation; NATO called it a grave violation.",
+   "sources": [
+    {
+     "url": "https://aljazeera.com/news/2026/11/20/poland-condemns-russian-provocation-after-airspace-violations",
+     "name": "Al Jazeera — Poland condemns Russian provocation"
+    },
+    {
+     "url": "https://euronews.com/2026/11/20/unidentified-object-falls-in-eastern-poland-amid-major-russian-attack-on-ukraine",
+     "name": "Euronews — Tusk denounces Russian provocation"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-11-16",
+   "date_precision": "day",
+   "id": "poland-nine-arrests",
+   "kind": "sabotage",
+   "title": "Poland arrests nine in alleged Russian sabotage ring",
+   "place": "Warsaw",
+   "region": null,
+   "country": "Poland",
+   "lat": 52.23,
+   "lon": 21.01,
+   "value": null,
+   "summary": "Tusk said the plots targeted Poland, Lithuania, Latvia and possibly Sweden.",
+   "sources": [
+    {
+     "url": "https://www.themoscowtimes.com/2026/11/19/poland-arrests-9-over-alleged-russian-sabotage-plots",
+     "name": "The Moscow Times — Poland arrests 9 over sabotage plots"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-11-01",
+   "date_precision": "month",
+   "id": "threod-arson",
+   "kind": "sabotage",
+   "title": "Foiled arson attempt at drone maker Threod Systems",
+   "place": "Near Tallinn",
+   "region": null,
+   "country": "Estonia",
+   "lat": 59.36,
+   "lon": 24.6,
+   "value": null,
+   "summary": "Estonia attributed the attempt to Russia’s GRU and decided to close its border.",
+   "sources": [
+    {
+     "url": "https://euronews.com/2026/11/20/estonia-to-shut-border-with-russia-over-gru-linked-sabotage-attack",
+     "name": "Euronews — Estonia to shut border over GRU-linked sabotage"
+    },
+    {
+     "url": "https://eualive.net/estonia-closes-land-border-with-russia/",
+     "name": "EUalive — Estonia closes land border"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-09-01",
+   "date_precision": "month",
+   "id": "f18-moldova",
+   "kind": "air",
+   "title": "Spanish F-18 shoots down Russian drone near the Moldovan border",
+   "place": "Romania–Moldova border",
+   "region": null,
+   "country": "Romania",
+   "lat": 46.2,
+   "lon": 28.1,
+   "value": null,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://newslantern.com/news/13360/2026-09-09/nato-jets-begin-shooting-down-russian-drones-as-european-airspace",
+     "name": "NewsLantern — NATO jets begin shooting down drones"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-08-01",
+   "date_precision": "month",
+   "id": "milrem-arson",
+   "kind": "sabotage",
+   "title": "Arson attack on drone maker Milrem Robotics",
+   "place": "Tallinn area",
+   "region": null,
+   "country": "Estonia",
+   "lat": 59.4,
+   "lon": 24.75,
+   "value": null,
+   "summary": "Estonia blamed Russian intelligence; the company supplies Ukraine with unmanned vehicles.",
+   "sources": [
+    {
+     "url": "https://www.aljazeera.com/news/2026/12/1/why-is-estonia-closing-all-border-crossings-with-russia",
+     "name": "Al Jazeera — Why is Estonia closing its border with Russia?"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-07-30",
+   "date_precision": "day",
+   "id": "kh101-july",
+   "kind": "air",
+   "title": "Russian Kh-101 cruise missile crashes in eastern Poland",
+   "place": "Eastern Poland",
+   "region": null,
+   "country": "Poland",
+   "lat": 51,
+   "lon": 23.5,
+   "value": null,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://political.org/2026/11/20/poland-accuses-russia-of-intentional-provocation-after-missiles-land-on-its-territory-during-massive-strike-on-ukraine/",
+     "name": "Political.org — Poland accuses Russia of provocation"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-07-27",
+   "date_precision": "day",
+   "id": "romania-intercepts",
+   "kind": "air",
+   "title": "Fourth Russian drone in four days enters Romania",
+   "place": "Tulcea county",
+   "region": null,
+   "country": "Romania",
+   "lat": 45.18,
+   "lon": 28.8,
+   "value": null,
+   "summary": "Romanian F-16s carried out the country’s first drone interceptions that month.",
+   "sources": [
+    {
+     "url": "https://www.globalmilitary.net/conflicts/european-airspace/",
+     "name": "Global Military — European airspace violations log"
+    },
+    {
+     "url": "https://newslantern.com/news/13360/2026-09-09/nato-jets-begin-shooting-down-russian-drones-as-european-airspace",
+     "name": "NewsLantern — NATO jets begin shooting down drones"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-05-29",
+   "date_precision": "day",
+   "id": "galati-strike",
+   "kind": "air",
+   "title": "Russian drone hits apartment block in Galați, injuring two",
+   "place": "Galați",
+   "region": null,
+   "country": "Romania",
+   "lat": 45.44,
+   "lon": 28.05,
+   "value": null,
+   "summary": "The first publicly reported Russian drone to wound civilians on NATO territory.",
+   "sources": [
+    {
+     "url": "https://drone-warfare.com/research/russia-drone-gray-zone-nato/",
+     "name": "Drone Warfare — Russia’s drone gray-zone campaign"
+    },
+    {
+     "url": "https://www.ir-ia.com/news/nato-condemns-russian-airspace-violations-in-poland-and-romania-reinforces-eastern-flank/",
+     "name": "IRIA — NATO condemns violations in Poland and Romania"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-05-08",
+   "date_precision": "day",
+   "id": "kaliningrad-drone",
+   "kind": "air",
+   "title": "Russian reconnaissance drone from Kaliningrad falls in Poland",
+   "place": "Warmian-Masurian province",
+   "region": null,
+   "country": "Poland",
+   "lat": 54.15,
+   "lon": 20.9,
+   "value": null,
+   "summary": "It crossed from the Kaliningrad exclave undetected.",
+   "sources": [
+    {
+     "url": "https://www.globalmilitary.net/conflicts/european-airspace/",
+     "name": "Global Military — European airspace violations log"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-04-16",
+   "date_precision": "day",
+   "id": "chilia-drone",
+   "kind": "air",
+   "title": "Russian drone violates Romanian airspace over Chilia Veche",
+   "place": "Chilia Veche",
+   "region": null,
+   "country": "Romania",
+   "lat": 45.42,
+   "lon": 29.29,
+   "value": null,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://www.globalmilitary.net/conflicts/european-airspace/",
+     "name": "Global Military — European airspace violations log"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-03-13",
+   "date_precision": "day",
+   "id": "pardina-drone",
+   "kind": "air",
+   "title": "Russian drone filmed flying low over Pardina",
+   "place": "Pardina",
+   "region": null,
+   "country": "Romania",
+   "lat": 45.3,
+   "lon": 28.95,
+   "value": null,
+   "summary": null,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Violations_of_non-combatant_airspaces_during_the_Russian_invasion_of_Ukraine",
+     "name": "Wikipedia — Violations of non-combatant airspace"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-03-01",
+   "date_precision": "month",
+   "id": "baltic-strays",
+   "kind": "air",
+   "title": "Ukrainian drones diverted by Russian jamming stray into Baltic airspace",
+   "place": "Baltic states and Finland",
+   "region": null,
+   "country": "Estonia / Latvia / Lithuania / Finland",
+   "lat": 57.3,
+   "lon": 26.8,
+   "value": null,
+   "summary": "Long-range drones aimed at Ust-Luga and Primorsk drifted into NATO airspace, which analysts tie to Russian GPS jamming.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/2026_Ukrainian_drone_incursions_into_the_Baltic_states",
+     "name": "Wikipedia — 2026 Ukrainian drone incursions into the Baltic states"
+    },
+    {
+     "url": "https://drone-warfare.com/research/russia-drone-gray-zone-nato/",
+     "name": "Drone Warfare — Russia’s drone gray-zone campaign"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-02-26",
+   "date_precision": "day",
+   "id": "oresund-drones",
+   "kind": "air",
+   "title": "Drones over the Öresund linked to a Russian intelligence ship",
+   "place": "Öresund strait",
+   "region": null,
+   "country": "Denmark / Sweden",
+   "lat": 55.85,
+   "lon": 12.75,
+   "value": null,
+   "summary": "Swedish forces shadowed the surveillance ship Zhigulevsk out of Swedish waters.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/%C3%98resund_drone_incident",
+     "name": "Wikipedia — Öresund drone incident"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-02-25",
+   "date_precision": "day",
+   "id": "sulina-drone",
+   "kind": "air",
+   "title": "Russian drone crosses into Romania for 20 minutes",
+   "place": "Danube delta",
+   "region": null,
+   "country": "Romania",
+   "lat": 44.95,
+   "lon": 29.55,
+   "value": null,
+   "summary": "The drone entered over Sfântu Gheorghe and left over Sulina.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Violations_of_non-combatant_airspaces_during_the_Russian_invasion_of_Ukraine",
+     "name": "Wikipedia — Violations of non-combatant airspace"
+    },
+    {
+     "url": "https://defence24.com/defence-policy/romania-battles-drones-is-it-doing-better-than-poland",
+     "name": "Defence24 — Romania battles drones"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-01-16",
+   "date_precision": "day",
+   "id": "lithuania-gru-charges",
+   "kind": "sabotage",
+   "title": "Lithuania charges gang it says GRU directed in arson plots",
+   "place": "Vilnius",
+   "region": null,
+   "country": "Lithuania",
+   "lat": 54.69,
+   "lon": 25.28,
+   "value": null,
+   "summary": "The target was a plant supplying radio scanners to Ukraine’s army.",
+   "sources": [
+    {
+     "url": "https://www.aljazeera.com/news/2026/1/16/lithuania-charges-multinational-gang-of-russian-directed-sabotage-attacks",
+     "name": "Al Jazeera — Lithuania charges Russian-directed sabotage gang"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2026-01-02",
+   "date_precision": "day",
+   "id": "lt-lv-cable",
+   "kind": "sea",
+   "title": "Lithuania–Latvia telecoms cable damaged",
+   "place": "Off Liepāja",
+   "region": null,
+   "country": "Latvia / Lithuania",
+   "lat": 56.25,
+   "lon": 20.9,
+   "value": null,
+   "summary": "Latvian police boarded a ship in Liepāja but later found no evidence linking it to the damage.",
+   "sources": [
+    {
+     "url": "https://www.malaymail.com/news/world/2026/01/06/baltic-sea-cable-sabotage-timeline-from-nord-stream-to-2026-whos-behind-the-attacks/204485",
+     "name": "Malay Mail — Baltic cable sabotage timeline"
+    },
+    {
+     "url": "https://polskieradio.pl/395/7785/Artykul/3629861,baltic-sea-cable-damage-probed-as-latvia-rules-out-ship-involvement",
+     "name": "Polskie Radio — Latvia rules out ship involvement"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2025-12-31",
+   "date_precision": "day",
+   "id": "elisa-cable",
+   "kind": "sea",
+   "title": "Elisa cable damaged; Finland seizes the cargo ship Fitburg",
+   "place": "Gulf of Finland",
+   "region": null,
+   "country": "Finland / Estonia",
+   "lat": 59.8,
+   "lon": 24.6,
+   "value": null,
+   "summary": "Finnish police detained crew members of a ship that had sailed from Russia.",
+   "sources": [
+    {
+     "url": "https://www.theregister.com/2026/01/02/finnish_cops_interviewing_fitburg_crew/",
+     "name": "The Register — Finnish police question Fitburg crew"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2025-11-17",
+   "date_precision": "day",
+   "id": "mika-railway",
+   "kind": "sabotage",
+   "title": "Explosion damages Warsaw–Lublin railway near Mika",
+   "place": "Mika, Masovian province",
+   "region": null,
+   "country": "Poland",
+   "lat": 51.83,
+   "lon": 21.67,
+   "value": null,
+   "summary": "Prime Minister Tusk called it sabotage; Poland says Russian intelligence recruited the perpetrators.",
+   "sources": [
+    {
+     "url": "https://www.opb.org/article/2026/02/18/russia-hybrid-war-alarms-poland-and-nato/",
+     "name": "NPR (via OPB) — Russia’s hybrid warfare rattles Poland"
+    },
+    {
+     "url": "https://www.globalsecurity.org/intell/world/russia/gru-ops-11.htm",
+     "name": "GlobalSecurity — GRU operations in Poland"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2025-10-01",
+   "date_precision": "month",
+   "id": "vilnius-balloons",
+   "kind": "hybrid",
+   "title": "Balloons from Belarus repeatedly close Vilnius airport",
+   "place": "Vilnius",
+   "region": null,
+   "country": "Lithuania",
+   "lat": 54.64,
+   "lon": 25.29,
+   "value": null,
+   "summary": "Lithuania called the smuggling balloons a hybrid attack and temporarily shut its border with Belarus.",
+   "sources": [
+    {
+     "url": "https://www.yahoo.com/news/articles/russia-wants-drain-europes-investigative-051248565.html",
+     "name": "AP (via Yahoo) — Russia’s sabotage campaign"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2025-09-19",
+   "date_precision": "day",
+   "id": "estonia-mig31",
+   "kind": "air",
+   "title": "Three Russian MiG-31s violate Estonian airspace",
+   "place": "Vaindloo island",
+   "region": null,
+   "country": "Estonia",
+   "lat": 59.82,
+   "lon": 26.36,
+   "value": null,
+   "summary": "The jets stayed in Estonian airspace for about 12 minutes. Estonia requested Article 4 consultations.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Violations_of_non-combatant_airspaces_during_the_Russian_invasion_of_Ukraine",
+     "name": "Wikipedia — Violations of non-combatant airspace"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2025-09-10",
+   "date_precision": "day",
+   "id": "poland-drone-swarm",
+   "kind": "air",
+   "title": "About 20 Russian drones enter Poland; NATO jets shoot some down",
+   "place": "Eastern Poland",
+   "region": null,
+   "country": "Poland",
+   "lat": 51.62,
+   "lon": 23.4,
+   "value": null,
+   "summary": "Up to four drones were shot down. Poland invoked NATO’s Article 4 and NATO launched Eastern Sentry.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Operation_Eastern_Sentry",
+     "name": "Wikipedia — Operation Eastern Sentry"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2025-08-20",
+   "date_precision": "day",
+   "id": "osiny-drone",
+   "kind": "air",
+   "title": "Russian drone crashes near Osiny after 100 km undetected",
+   "place": "Osiny, Lublin province",
+   "region": null,
+   "country": "Poland",
+   "lat": 51.9,
+   "lon": 22.43,
+   "value": null,
+   "summary": "The drone travelled roughly 100 km into Poland without being picked up by radar.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/%C3%98resund_drone_incident",
+     "name": "Wikipedia — Öresund drone incident (background)"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2025-02-21",
+   "date_precision": "day",
+   "id": "clion-cable",
+   "kind": "sea",
+   "title": "C-Lion1 cable damaged east of Gotland",
+   "place": "Baltic Sea",
+   "region": null,
+   "country": "Sweden",
+   "lat": 57.4,
+   "lon": 19.3,
+   "value": null,
+   "summary": "Sweden opened a sabotage investigation; it was the third time in months the cable had been damaged.",
+   "sources": [
+    {
+     "url": "https://en.protothema.gr/2025/02/21/sweden-investigation-into-possible-sabotage-of-a-submarine-telecommunications-cable-in-the-baltic-sea/",
+     "name": "Proto Thema — Sweden investigates cable damage"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2025-01-26",
+   "date_precision": "day",
+   "id": "latvia-gotland-cable",
+   "kind": "sea",
+   "title": "Latvia–Gotland fibre cable damaged",
+   "place": "Baltic Sea",
+   "region": null,
+   "country": "Latvia / Sweden",
+   "lat": 57.1,
+   "lon": 19.9,
+   "value": null,
+   "summary": "NATO and police opened an investigation after the cable malfunctioned.",
+   "sources": [
+    {
+     "url": "https://www.malaymail.com/news/world/2026/01/06/baltic-sea-cable-sabotage-timeline-from-nord-stream-to-2026-whos-behind-the-attacks/204485",
+     "name": "Malay Mail — Baltic cable sabotage timeline"
+    }
+   ],
+   "article": null
+  },
+  {
+   "date": "2024-12-25",
+   "date_precision": "day",
+   "id": "estlink2",
+   "kind": "sea",
+   "title": "Estlink 2 power cable and telecom cables damaged",
+   "place": "Gulf of Finland",
+   "region": null,
+   "country": "Finland / Estonia",
+   "lat": 59.95,
+   "lon": 25.2,
+   "value": null,
+   "summary": "Finland detained the tanker Eagle S, part of Russia’s “shadow fleet”; its captain and two officers were later charged.",
+   "sources": [
+    {
+     "url": "https://thebulletin.org/2026/02/seabed-zero-baltic-sabotage/",
+     "name": "Bulletin of the Atomic Scientists — Seabed zero"
+    },
+    {
+     "url": "https://www.insurancejournal.com/news/international/2026/01/02/852882.htm",
+     "name": "Insurance Journal — Baltic cable investigations"
+    }
+   ],
+   "article": null
+  }
+ ]
+}
