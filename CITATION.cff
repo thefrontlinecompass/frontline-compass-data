@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below and link to the tracker page."
+title: "Frontline Compass open data: Russia–Ukraine war, energy war and NATO eastern flank trackers"
+type: dataset
+authors:
+  - name: "Frontline Compass"
+    website: "https://thefrontlinecompass.com"
+license: CC-BY-4.0
+url: "https://thefrontlinecompass.com/data/"
+repository-code: "https://github.com/thefrontlinecompass/frontline-compass-data"
+keywords: [Ukraine, Russia, war, refineries, oil, energy, NATO, hybrid warfare, OSINT, open data]
