@@ -7,8 +7,33 @@
  "description": "Airspace violations, undersea cable and pipeline damage, sabotage, arrests and border measures, with dates, locations and sources.",
  "licence": "CC BY 4.0 — credit \"Frontline Compass\" with a link to the tracker page",
  "tracker_page": "https://thefrontlinecompass.com/trackers/eastern-flank-incidents/",
- "count": 28,
+ "count": 29,
  "items": [
+  {
+   "date": "2026-12-18",
+   "date_precision": "day",
+   "id": "romania-ships-sulina-dec18",
+   "kind": "sea",
+   "title": "Drones hit three merchant ships off Sulina, Romania",
+   "place": "Sulina",
+   "region": null,
+   "country": "Romania",
+   "lat": 45.1,
+   "lon": 29.75,
+   "value": null,
+   "summary": "Romanian officials said drones struck three foreign-flagged merchant ships near Sulina in two incidents, one 4.3 km from the coast; the foreign ministry called it an irresponsible escalation of Russia's war.",
+   "sources": [
+    {
+     "url": "https://kyivindependent.com/drones-strike-3-ships-off-romanias-black-sea-coast/",
+     "name": "Kyiv Independent — Drones strike 3 ships off Romania's Black Sea coast"
+    },
+    {
+     "url": "https://www.bloomberg.com/news/articles/2026-12-18/romania-says-three-cargo-ships-struck-by-drones-in-black-sea",
+     "name": "Bloomberg — Romania says three cargo ships struck by drones in Black Sea"
+    }
+   ],
+   "article": "https://thefrontlinecompass.com/news/ukraine-war-briefing-2026-12-19/"
+  },
   {
    "date": "2026-12-15",
    "date_precision": "day",

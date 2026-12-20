@@ -7,8 +7,33 @@
  "description": "Dated meetings, proposals and statements in the negotiations, with sources.",
  "licence": "CC BY 4.0 — credit \"Frontline Compass\" with a link to the tracker page",
  "tracker_page": "https://thefrontlinecompass.com/trackers/peace-talks/",
- "count": 31,
+ "count": 32,
  "items": [
+  {
+   "date": "2026-12-18",
+   "date_precision": "day",
+   "id": "zelensky-uninterrupted-truce-proposal",
+   "kind": "proposal",
+   "title": "Zelensky proposes one unbroken ceasefire from 24 December to 8 January",
+   "place": "Kyiv",
+   "region": null,
+   "country": "Ukraine",
+   "lat": 50.45,
+   "lon": 30.52,
+   "value": null,
+   "summary": "Zelensky said Kyiv backs a continuous holiday ceasefire instead of three short truces, raised it with Witkoff and Trump, and suggested talks in Abu Dhabi after the holidays; Moscow had not responded.",
+   "sources": [
+    {
+     "url": "https://meduza.io/en/news/2026/12/18/zelensky-calls-for-an-uninterrupted-ceasefire-from-december-24-to-january-8-rather-than-three-shorter-holiday-truces-proposed-by-russia",
+     "name": "Meduza — Zelensky calls for an uninterrupted ceasefire from December 24 to January 8"
+    },
+    {
+     "url": "https://www.france24.com/en/europe/20261218-live-ukraine-attacks-russia-bridge-crimea-moscow-installed-official-says",
+     "name": "France 24 — Zelensky says holiday truces offer good chance for lasting ceasefire"
+    }
+   ],
+   "article": "https://thefrontlinecompass.com/news/ukraine-war-briefing-2026-12-19/"
+  },
   {
    "date": "2026-12-16",
    "date_precision": "day",

@@ -7,8 +7,33 @@
  "description": "One row per reported strike since January 2024: date, facility, type, location, operator, yearly capacity and sources.",
  "licence": "CC BY 4.0 — credit \"Frontline Compass\" with a link to the tracker page",
  "tracker_page": "https://thefrontlinecompass.com/trackers/refinery-strikes/",
- "count": 178,
+ "count": 179,
  "items": [
+  {
+   "date": "2026-12-18",
+   "date_precision": "day",
+   "id": "ilsky",
+   "kind": "refinery",
+   "title": "Ilsky refinery",
+   "place": "Ilsky",
+   "region": "Krasnodar Krai",
+   "country": "Russia",
+   "lat": 44.85,
+   "lon": 38.56,
+   "value": 6.6,
+   "summary": "A large fire broke out during a drone attack late on 18 December; ASTRA said a tank farm and an adjacent processing area were affected.",
+   "sources": [
+    {
+     "url": "https://kyivindependent.com/ukraine-reportedly-strikes-russias-ilsky-oil-refinery/",
+     "name": "Kyiv Independent — Ukraine reportedly strikes Russia's Ilsky oil refinery"
+    },
+    {
+     "url": "https://www.yahoo.com/news/articles/three-injured-fire-breaks-enterprise-083555081.html",
+     "name": "Reuters via Yahoo News — Fire breaks out at enterprise in drone attacks on southern Russia"
+    }
+   ],
+   "article": "https://thefrontlinecompass.com/news/ilsky-refinery-fire-krasnodar-drone-attack/"
+  },
   {
    "date": "2026-12-17",
    "date_precision": "day",
