@@ -1,5 +1,7 @@
 # Frontline Compass open data
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25494797.svg)](https://doi.org/10.5281/zenodo.25494797)
+
 Open, sourced datasets on the Russia–Ukraine war, NATO's eastern flank and the energy war, maintained by the [Frontline Compass](https://thefrontlinecompass.com) newsroom. Updated daily from our live trackers.
 
 | Dataset | Rows | What it covers | Live tracker |
@@ -42,6 +44,12 @@ df.groupby("title").size().sort_values(ascending=False).head(10)
 const r = await fetch("https://thefrontlinecompass.com/data/json/refinery-strikes.json");
 const { items } = await r.json();
 ```
+
+## How to cite
+
+Kell, A. (2026). *Frontline Compass open data: Russia–Ukraine war, energy war and NATO eastern flank trackers* [Data set]. Frontline Compass. Zenodo. https://doi.org/10.5281/zenodo.25494797
+
+This DOI always resolves to the latest archived version; each release also has its own version DOI on Zenodo.
 
 ## Licence and credit
 
