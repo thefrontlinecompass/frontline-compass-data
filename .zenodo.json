@@ -1,0 +1,31 @@
+{
+  "title": "Frontline Compass open data: Russia–Ukraine war, energy war and NATO eastern flank trackers",
+  "upload_type": "dataset",
+  "description": "<p>Open, sourced datasets maintained by the Frontline Compass newsroom and updated daily from its live trackers: Ukrainian drone and missile strikes on Russian oil refineries, export terminals, pumping stations and fuel depots since January 2024; Russian hybrid activity against NATO's eastern members (airspace violations, undersea cable damage, sabotage, arrests, border measures); and a timeline of Russia–Ukraine peace talks. CSV and JSON, with sources for every row.</p><p>Live trackers: https://thefrontlinecompass.com/data/</p>",
+  "creators": [
+    {
+      "name": "Kell, Adrian",
+      "affiliation": "Frontline Compass"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "Russia–Ukraine war",
+    "Ukraine",
+    "Russia",
+    "oil refineries",
+    "energy war",
+    "NATO",
+    "hybrid warfare",
+    "OSINT",
+    "open data"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://thefrontlinecompass.com/data/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
