@@ -7,8 +7,33 @@
  "description": "Airspace violations, undersea cable and pipeline damage, sabotage, arrests and border measures, with dates, locations and sources.",
  "licence": "CC BY 4.0 — credit \"Frontline Compass\" with a link to the tracker page",
  "tracker_page": "https://thefrontlinecompass.com/trackers/eastern-flank-incidents/",
- "count": 29,
+ "count": 30,
  "items": [
+  {
+   "date": "2026-12-19",
+   "date_precision": "day",
+   "id": "romania-f16-downs-drone-dec19",
+   "kind": "air",
+   "title": "Romanian F-16s shoot down a drone over the Black Sea",
+   "place": "Black Sea off Sulina",
+   "region": null,
+   "country": "Romania",
+   "lat": 45.05,
+   "lon": 29.95,
+   "value": null,
+   "summary": "Romania's Defence Ministry said its F-16 pilots downed a drone that entered Romanian airspace over the Black Sea at about 14:00 GMT, a day after drones hit three ships off Sulina; it did not say where the drone came from.",
+   "sources": [
+    {
+     "url": "https://www.ukrinform.net/rubric-ato/4197102-romanian-f16s-shoot-down-drone-over-black-sea.html",
+     "name": "Ukrinform — Romanian F-16s shoot down drone over Black Sea"
+    },
+    {
+     "url": "https://sofiaglobe.com/2026/12/19/romanian-air-force-f-16-pilots-shoot-down-drone-over-black-sea-in-countrys-airspace/",
+     "name": "The Sofia Globe — Romanian Air Force F-16 pilots shoot down drone over Black Sea"
+    }
+   ],
+   "article": "https://thefrontlinecompass.com/news/romania-blames-russia-ship-drone-strikes-f16-downs-drone/"
+  },
   {
    "date": "2026-12-18",
    "date_precision": "day",
