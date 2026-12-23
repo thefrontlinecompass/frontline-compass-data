@@ -7,8 +7,33 @@
  "description": "Airspace violations, undersea cable and pipeline damage, sabotage, arrests and border measures, with dates, locations and sources.",
  "licence": "CC BY 4.0 — credit \"Frontline Compass\" with a link to the tracker page",
  "tracker_page": "https://thefrontlinecompass.com/trackers/eastern-flank-incidents/",
- "count": 30,
+ "count": 31,
  "items": [
+  {
+   "date": "2026-12-21",
+   "date_precision": "day",
+   "id": "poland-gdansk-tyre-plot",
+   "kind": "sabotage",
+   "title": "Poland says it foiled a GRU plot to burn a Gdańsk warehouse of tyres for Ukraine",
+   "place": "Gdańsk",
+   "region": null,
+   "country": "Poland",
+   "lat": 54.35,
+   "lon": 18.65,
+   "value": null,
+   "summary": "Poland's special services coordinator Tomasz Siemoniak said the ABW caught two men in an ambush before they could set fire to a warehouse storing tyres for Ukraine's army; four Polish citizens detained on 19 November are charged with espionage.",
+   "sources": [
+    {
+     "url": "https://theprint.in/world/poland-foils-russian-ordered-arson-plot-in-gdansk/3132351/",
+     "name": "Reuters (via ThePrint) — Poland foils Russian-ordered arson plot in Gdansk"
+    },
+    {
+     "url": "https://kyivindependent.com/poland-foils-russian-plot-to-set-fire-to-tires-destined-for-ukrainian-military-vehicles/",
+     "name": "Kyiv Independent — Poland foils Russian plot to set fire to tires destined for Ukrainian military vehicles"
+    }
+   ],
+   "article": "https://thefrontlinecompass.com/news/poland-foils-gru-arson-plot-gdansk-tyres-ukraine/"
+  },
   {
    "date": "2026-12-19",
    "date_precision": "day",
