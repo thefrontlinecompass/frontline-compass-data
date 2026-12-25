@@ -7,8 +7,37 @@
  "description": "Dated meetings, proposals and statements in the negotiations, with sources.",
  "licence": "CC BY 4.0 — credit \"Frontline Compass\" with a link to the tracker page",
  "tracker_page": "https://thefrontlinecompass.com/trackers/peace-talks/",
- "count": 32,
+ "count": 33,
  "items": [
+  {
+   "date": "2026-12-23",
+   "date_precision": "day",
+   "id": "christmas-truce-in-force",
+   "kind": "ceasefire",
+   "title": "First 48-hour holiday truce comes into force",
+   "place": "Line of contact, Ukraine",
+   "region": null,
+   "country": "Ukraine",
+   "lat": 48.5,
+   "lon": 37,
+   "value": null,
+   "summary": "The US-brokered Christmas ceasefire began at 21:01 GMT on 23 December after a day of Russian strikes; both defence ministries ordered a halt to fire and deep strikes until 21:01 GMT on 25 December and warned they would answer violations.",
+   "sources": [
+    {
+     "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes",
+     "name": "Al Jazeera — Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes"
+    },
+    {
+     "url": "https://www.france24.com/en/europe/20261223-live-russian-ballistic-missiles-strike-kyiv-and-zaporizhzhia-ahead-of-holiday-ceasefires",
+     "name": "France 24 — Christmas ceasefire begins after hourslong Russian barrage on Ukraine"
+    },
+    {
+     "url": "https://unn.ua/en/news/covers-the-entire-territory-of-ukraine-and-applies-to-all-types-of-weapons-the-general-staff-issued-a-statement-on-the-ceasefire",
+     "name": "UNN — General Staff statement on the ceasefire"
+    }
+   ],
+   "article": "https://thefrontlinecompass.com/news/christmas-ceasefire-takes-effect-ukraine-russia/"
+  },
   {
    "date": "2026-12-18",
    "date_precision": "day",

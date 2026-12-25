@@ -7,8 +7,33 @@
  "description": "Airspace violations, undersea cable and pipeline damage, sabotage, arrests and border measures, with dates, locations and sources.",
  "licence": "CC BY 4.0 — credit \"Frontline Compass\" with a link to the tracker page",
  "tracker_page": "https://thefrontlinecompass.com/trackers/eastern-flank-incidents/",
- "count": 31,
+ "count": 32,
  "items": [
+  {
+   "date": "2026-12-23",
+   "date_precision": "day",
+   "id": "finland-hornet-drone-pihtipudas",
+   "kind": "air",
+   "title": "Finnish Hornet shoots down a suspected drone over central Finland",
+   "place": "Havukkamäki, near Pihtipudas",
+   "region": null,
+   "country": "Finland",
+   "lat": 63.5,
+   "lon": 25.85,
+   "value": null,
+   "summary": "The Finnish Air Force said an F/A-18 Hornet shot down a probable drone at 09:55 GMT about 20 km north-east of Pihtipudas after tracking it in Finnish airspace; its origin has not been disclosed.",
+   "sources": [
+    {
+     "url": "https://yle.fi/a/74-20263893",
+     "name": "Yle — Air Force shoots down probable drone suspected of violating Finnish airspace"
+    },
+    {
+     "url": "https://thehill.com/homenews/ap/ap-international/ap-finnish-fighter-jets-shoot-down-suspected-drone-flying-over-finlands-airspace/",
+     "name": "AP via The Hill — Finnish fighter jets shoot down suspected drone"
+    }
+   ],
+   "article": "https://thefrontlinecompass.com/news/finland-hornet-shoots-down-drone-pihtipudas/"
+  },
   {
    "date": "2026-12-21",
    "date_precision": "day",
