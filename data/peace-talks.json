@@ -7,8 +7,58 @@
  "description": "Dated meetings, proposals and statements in the negotiations, with sources.",
  "licence": "CC BY 4.0 — credit \"Frontline Compass\" with a link to the tracker page",
  "tracker_page": "https://thefrontlinecompass.com/trackers/peace-talks/",
- "count": 33,
+ "count": 35,
  "items": [
+  {
+   "date": "2026-12-24",
+   "date_precision": "day",
+   "id": "eucom-truce-monitoring",
+   "kind": "ceasefire",
+   "title": "US European Command launches truce monitoring mechanism",
+   "place": "Kyiv",
+   "region": null,
+   "country": "Ukraine",
+   "lat": 50.45,
+   "lon": 30.52,
+   "value": null,
+   "summary": "Ukrainian negotiator David Arakhamia said EUCOM had set up a cell, including Ukrainian and Russian military intelligence representatives, to monitor the Christmas truce; the Kremlin said it knew nothing about it.",
+   "sources": [
+    {
+     "url": "https://kyivindependent.com/us-launches-christmas-ceasefire-monitoring-mechanism-as-ukraine-fears-russian-violations/",
+     "name": "Kyiv Independent — US launches Christmas ceasefire monitoring mechanism"
+    },
+    {
+     "url": "https://mezha.net/eng/news/mezha-aac98f59dd2254124969861d_russian_offensive_campaign",
+     "name": "Mezha (ISW summary) — Russian Offensive Campaign Assessment, December 24, 2026"
+    }
+   ],
+   "article": "https://thefrontlinecompass.com/news/ukraine-war-briefing-2026-12-25/"
+  },
+  {
+   "date": "2026-12-24",
+   "date_precision": "day",
+   "id": "kremlin-no-truce-extension",
+   "kind": "setback",
+   "title": "Kremlin says extending the truce to 7 January has not been discussed",
+   "place": "Moscow",
+   "region": null,
+   "country": "Russia",
+   "lat": 55.75,
+   "lon": 37.62,
+   "value": null,
+   "summary": "Kremlin spokesman Dmitry Peskov said an unbroken ceasefire until Orthodox Christmas had not been discussed, and Putin said Moscow had received no other requests, despite calls from Kyiv and European leaders.",
+   "sources": [
+    {
+     "url": "https://en.ilsole24ore.com/art/ukraine-war-latest-news-trump-calls-for-a-ceasefire-to-be-enforced-and-for-both-sides-to-comply-AJY6p9vC",
+     "name": "Il Sole 24 Ore — Kremlin: there have been no discussions regarding an extension of the ceasefire"
+    },
+    {
+     "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/25/ukraine-and-russia-say-christmas-truce-largely-holding",
+     "name": "Free Malaysia Today (AFP) — Ukraine and Russia say Christmas truce largely holding"
+    }
+   ],
+   "article": "https://thefrontlinecompass.com/news/kremlin-says-truce-extension-not-discussed/"
+  },
   {
    "date": "2026-12-23",
    "date_precision": "day",
