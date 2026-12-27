@@ -7,8 +7,37 @@
  "description": "Airspace violations, undersea cable and pipeline damage, sabotage, arrests and border measures, with dates, locations and sources.",
  "licence": "CC BY 4.0 — credit \"Frontline Compass\" with a link to the tracker page",
  "tracker_page": "https://thefrontlinecompass.com/trackers/eastern-flank-incidents/",
- "count": 32,
+ "count": 33,
  "items": [
+  {
+   "date": "2026-12-25",
+   "date_precision": "day",
+   "id": "finland-porvoo-airspace-dec25",
+   "kind": "air",
+   "title": "Russian military aircraft suspected of violating Finnish airspace off Porvoo",
+   "place": "Gulf of Finland, off Porvoo",
+   "region": null,
+   "country": "Finland",
+   "lat": 60.2,
+   "lon": 25.75,
+   "value": null,
+   "summary": "Finland's Defence Ministry said a Russian military aircraft is suspected of briefly entering Finnish airspace over the Gulf of Finland off Porvoo on the evening of 25 December; the Border Guard is investigating.",
+   "sources": [
+    {
+     "url": "https://www.spokesman.com/stories/2026/dec/25/finland-says-object-it-shot-down-was-highly-likely/",
+     "name": "Reuters via The Spokesman-Review — Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation"
+    },
+    {
+     "url": "https://yle.fi/a/74-20264022",
+     "name": "Yle — Venäläiskoneen epäillään loukanneen Suomen ilmatilaa"
+    },
+    {
+     "url": "https://www.kyivpost.com/post/93989",
+     "name": "Kyiv Post — Finland reports new suspected airspace violation after Russian missile downing"
+    }
+   ],
+   "article": "https://thefrontlinecompass.com/news/finland-russian-aircraft-airspace-porvoo/"
+  },
   {
    "date": "2026-12-23",
    "date_precision": "day",

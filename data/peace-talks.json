@@ -7,8 +7,37 @@
  "description": "Dated meetings, proposals and statements in the negotiations, with sources.",
  "licence": "CC BY 4.0 — credit \"Frontline Compass\" with a link to the tracker page",
  "tracker_page": "https://thefrontlinecompass.com/trackers/peace-talks/",
- "count": 35,
+ "count": 36,
  "items": [
+  {
+   "date": "2026-12-25",
+   "date_precision": "day",
+   "id": "christmas-truce-ends-kyiv-strike",
+   "kind": "setback",
+   "title": "First holiday truce ends and Russia strikes Kyiv within an hour",
+   "place": "Kyiv",
+   "region": null,
+   "country": "Ukraine",
+   "lat": 50.45,
+   "lon": 30.52,
+   "value": null,
+   "summary": "The 48-hour Christmas truce expired at 21:01 GMT on 25 December without an extension; Russian ballistic missiles struck Kyiv about an hour later, and Moscow said it hit the Darnytsia power plant. Ukraine counted 7,383 Russian breaches, Russia 3,556 Ukrainian ones.",
+   "sources": [
+    {
+     "url": "https://tass.com/defense/2241419",
+     "name": "TASS — Christmas truce announced by Russian president ends"
+    },
+    {
+     "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/",
+     "name": "Kyiv Independent — Russia launches ballistic missile at Kyiv shortly after Christmas ceasefire ends"
+    },
+    {
+     "url": "https://www.tbsnews.net/worldbiz/europe/russian-missiles-target-kyiv-after-christmas-truce-ends-1643086",
+     "name": "TBS News (AFP) — Russian missiles target Kyiv after Christmas truce ends"
+    }
+   ],
+   "article": "https://thefrontlinecompass.com/news/christmas-truce-ends-russia-missiles-kyiv/"
+  },
   {
    "date": "2026-12-24",
    "date_precision": "day",
